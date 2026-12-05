@@ -478,9 +478,9 @@
       "https://www.pcbway.com/blog/News/PCBWay_Plug_In_for_KiCad_3ea6219c.html",
       "https://www.pcbway.com/blog/Tapping/Threaded_Holes_in_CNC_Machining_Thread_Types_Depth_and_Design_Tips_4496b79a.html",
       "https://www.pcbway.com/blog/CNC_Machining/Electrical_Discharge_Machining_EDM_Process_Types_Technical_Guide_3f35da5a.html",
+      "https://www.pcbway.com/blog/PCB_Design_Layout/USB_C_5A_Explained_How_Type_C_Pins_Handle_High_Current_6b237d19.html",
       "https://www.pcbway.com/blog/PCB_Design_Layout/PCB_Thermal_Relief_vs_Solid_Connection_Why_Use_Thermal_Relief_Pads_1b75c5fc.html",
       "https://www.pcbway.com/blog/PCB_Design_Layout/PCB_Teardrops_Are_They_Necessary_for_PCB_Vias_ece1f49d.html",
-      "https://www.pcbway.com/blog/PCB_Design_Layout/PCB_Routing_and_the_Glass_Weave_Effect_in_High_Speed_Designs_ba460f85.html",
       "https://www.pcbway.com/blog/Welding/Welded_Sheet_Metal_Parts_Design_Guidelines_a79851e3.html",
       "https://www.pcbway.com/blog/Tapping/Tapped_Parts_Design_Guidelines_23598863.html",
       "https://www.pcbway.com/blog/Sheet-Cutting/Sheet_Cutting_Design_Guidelines_b0e8981b.html",
@@ -497,6 +497,10 @@
       "https://www.pcbway.com/blog?tag=Kicad",
       "https://www.pcbway.com/blog?tag=PCB+design",
       "https://www.pcbway.com/blog/News/Impact_of_the_New_U_S_Tariff_Policy_on_Customs_Clearance_51dff4fd.html",
+      "https://www.pcbway.com/blog?tag=type+c+pins",
+      "https://www.pcbway.com/blog?tag=usb+type+c+pinout",
+      "https://www.pcbway.com/blog?tag=5a+usb+c+cable",
+      "https://www.pcbway.com/blog?tag=usb+c+5a",
       "https://www.pcbway.com/blog?tag=thermal+relief",
       "https://www.pcbway.com/blog?tag=pcb+thermal+relief",
       "https://www.pcbway.com/blog?tag=thermal+relief+pad",
@@ -505,6 +509,7 @@
       "https://www.pcbway.com/blog?tag=pcb+teardrops",
       "https://www.pcbway.com/blog?tag=teardrop+in+pcb",
       "https://www.pcbway.com/blog?tag=pcb+teardrop+design",
+      "https://www.pcbway.com/blog/PCB_Design_Layout/PCB_Routing_and_the_Glass_Weave_Effect_in_High_Speed_Designs_ba460f85.html",
       "https://www.pcbway.com/blog?tag=PCB+routing",
       "https://www.pcbway.com/blog?tag=high-speed+design",
       "https://www.pcbway.com/blog?tag=glass+weave+effect",
@@ -564,10 +569,6 @@
       "https://www.pcbway.com/blog?tag=Back-to-Back+MOSFETs",
       "https://www.pcbway.com/blog?tag=Bidirectional+MOSFET+Switch",
       "https://www.pcbway.com/blog?tag=Reverse+Current+Blocking",
-      "https://www.pcbway.com/blog/PCB_Design_Tutorial/Rev_A_Bring_Up_Notes_Worth_Writing_Before_You_Hit_Place_Order_d700236a.html",
-      "https://www.pcbway.com/blog/PCB_Design_Tutorial",
-      "https://www.pcbway.com/blog?tag=Prototyping",
-      "https://www.pcbway.com/blog?tag=Tutorial",
       "https://www.pcbway.com/blog/Activities/Submit_for_Publication___Now_I_Write_Articles_in_PCBWay.html",
       "https://www.pcbway.com/blog/Engineering_Technical",
       "https://www.pcbway.com/blog/help_center/How_to_Use_Payoneer_to_Pay_for_Orders_a72bb66b.html",
@@ -591,8 +592,7 @@
       "https://www.pcbway.com/pcbdesign/quotelayout?reffercode=blog",
       "https://www.pcbway.com/capabilities.html",
       "https://www.pcbway.com/advanced-pcb-capabilities.html",
-      "https://www.pcbway.com/pcb-service.html",
-      "https://www.pcbway.com/pcb_prototype/PCB_assembly_Capabilities.html"
+      "https://www.pcbway.com/pcb-service.html"
     ],
     "Protolabs": [
       "https://www.protolabs.com/",
@@ -795,6 +795,7 @@
       "https://www.xometry.com/capabilities/cnc-machining-service",
       "https://www.xometry.com/capabilities/injection-molding-service",
       "https://www.xometry.com/resources",
+      "https://www.xometry.com/resources/design-guides/technical-drawing-best-practices",
       "https://www.xometry.com/resources/machining/wire-harness-assembly",
       "https://www.xometry.com/resources/machining/industrial-wire-harness",
       "https://www.xometry.com/resources/machining/boat-wire-harness",
@@ -864,7 +865,6 @@
       "https://www.xometry.com/resources/blog/scott-benson",
       "https://www.xometry.com/resources/case-studies/ryvid",
       "https://www.xometry.com/resources/case-studies/iclick",
-      "https://www.xometry.com/resources/design-guides/technical-drawing-best-practices",
       "https://www.xometry.com/resources/materials/4140-alloy-steel",
       "https://www.xometry.com/resources/materials/superalloys",
       "https://www.xometry.com/resources/materials/inconel",
@@ -948,15 +948,8 @@
       "https://quote.emachineshop.com/emachineshop/widget/upload"
     ]
   },
-  "last_run_at": "2026-12-04T02:16:19+00:00",
+  "last_run_at": "2026-12-05T09:15:46+00:00",
   "runs": [
-    {
-      "errors": 27,
-      "events": 73,
-      "finished_at": "2026-10-05T07:13:28+00:00",
-      "mode": "daily",
-      "run_id": "20261005T065743Z"
-    },
     {
       "errors": 28,
       "events": 92,
@@ -1369,6 +1362,13 @@
       "finished_at": "2026-12-04T02:16:19+00:00",
       "mode": "daily",
       "run_id": "20261204T015823Z"
+    },
+    {
+      "errors": 30,
+      "events": 192,
+      "finished_at": "2026-12-05T09:15:46+00:00",
+      "mode": "daily",
+      "run_id": "20261205T085837Z"
     }
   ],
   "schema_version": 2
