@@ -948,15 +948,8 @@
       "https://quote.emachineshop.com/emachineshop/widget/upload"
     ]
   },
-  "last_run_at": "2026-12-05T09:15:46+00:00",
+  "last_run_at": "2026-12-06T09:04:45+00:00",
   "runs": [
-    {
-      "errors": 28,
-      "events": 92,
-      "finished_at": "2026-10-06T07:46:26+00:00",
-      "mode": "daily",
-      "run_id": "20261006T073054Z"
-    },
     {
       "errors": 38,
       "events": 131,
@@ -1369,6 +1362,13 @@
       "finished_at": "2026-12-05T09:15:46+00:00",
       "mode": "daily",
       "run_id": "20261205T085837Z"
+    },
+    {
+      "errors": 30,
+      "events": 51,
+      "finished_at": "2026-12-06T09:04:45+00:00",
+      "mode": "daily",
+      "run_id": "20261206T084816Z"
     }
   ],
   "schema_version": 2
