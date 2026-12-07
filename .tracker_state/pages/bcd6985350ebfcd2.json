@@ -1,0 +1,243 @@
+{
+  "canonical": "",
+  "category": "content",
+  "competitor": "PCBWay",
+  "ctas": [
+    {
+      "href": "https://www.pcbway.com/orderonline.aspx",
+      "text": "PCB Instant Quote"
+    },
+    {
+      "href": "javascript:void(0)",
+      "text": "Sign Up"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "By Source Files"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "View all source files projects"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "Source Files"
+    },
+    {
+      "href": "https://www.pcbway.com/pcbdesign/quotelayout",
+      "text": "PCB layout"
+    },
+    {
+      "href": "https://www.pcbway.com/pcbdesign/quotelayout",
+      "text": "CB layout"
+    },
+    {
+      "href": "https://www.pcbway.com/blog/club-publish.html",
+      "text": "Submit for Publication"
+    },
+    {
+      "href": "https://www.pcbway.com/blog/Activities/Submit_for_Publication___Now_I_Write_Articles_in_PCBWay.html",
+      "text": "Write for PCBWay"
+    },
+    {
+      "href": "https://www.pcbway.com/blog?tag=PCB+industry",
+      "text": "PCB industry"
+    },
+    {
+      "href": "https://www.pcbway.com/contact.html",
+      "text": "Contact us"
+    }
+  ],
+  "discovered_via": "links",
+  "fetched_at": "2026-12-07T09:56:34+00:00",
+  "final_url": "https://www.pcbway.com/blog/PCB_Design_Layout/Half_Bridge_PCB_Layout_Guidelines_for_EMI_Reduction_8ed2c326.html",
+  "first_seen_at": "2026-12-07T09:56:34+00:00",
+  "h1": "Half-Bridge PCB Layout Guidelines for EMI Reduction",
+  "headings": [
+    {
+      "level": "h1",
+      "text": "Half-Bridge PCB Layout Guidelines for EMI Reduction"
+    },
+    {
+      "level": "h2",
+      "text": "1. Why Are Half-Bridge Topologies Important in Low-Voltage DC-DC Converters?"
+    },
+    {
+      "level": "h2",
+      "text": "2. Where Does EMI Come From? Focus on High dV/dt and dI/dt"
+    },
+    {
+      "level": "h3",
+      "text": "Buck Topology"
+    },
+    {
+      "level": "h3",
+      "text": "Boost Topology"
+    },
+    {
+      "level": "h3",
+      "text": "Inverting Buck Topology"
+    },
+    {
+      "level": "h3",
+      "text": "Four-Switch Buck-Boost Topology"
+    },
+    {
+      "level": "h2",
+      "text": "3. Real-World Test Results: Does PCB Layout Really Affect EMI?"
+    },
+    {
+      "level": "h2",
+      "text": "Conclusion"
+    },
+    {
+      "level": "h3",
+      "text": "Related articles"
+    }
+  ],
+  "images": [
+    {
+      "alt": "",
+      "src": "/project/img/images/avatar/user-pic.png"
+    },
+    {
+      "alt": "",
+      "src": "/project/img/images/loading-pro.gif"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3.us-west-2.amazonaws.com/web/23/10/03/1152415436848m.jpeg"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3.us-west-2.amazonaws.com/web/25/02/01/195239553dd028d967de6453aa74b91ac0e5423e73248m.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3-us-west-2.amazonaws.com/web/21/08/30/1823256917346m.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/07/1629518176e4e9d92395946fca4f804d88570af780635t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/07/155305362b2f6c6a54a6345288825cc905aafb6cd0267t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/07/155345439ca6111c23fc240d5b95a0d52049e11d33403t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/07/1556176739931fe4e43534aa780062396e28215515718t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/07/1603048117e938c156d7e4f96bcb49042ecabac633473t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/07/160738334bcc88da5abc844cfabea31944214c37c6721t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/07/161420022b108326962da4d20b1bda3760ecf3ee02300t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/07/16201103130c9f43ff3534dcda6c1886d665e00224115t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/07/1630120586b7878805ce947c285f092b7203685832048t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/07/163024908dec979e124f04fc4a8e4aea0f5ea2ffa8754t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/07/163037270708cbe9d7f7d4d0c8591f9fb7c63263f7860t.png"
+    },
+    {
+      "alt": "",
+      "src": "/img/images/note-tips.png"
+    }
+  ],
+  "meta_description": "",
+  "modified_at": "",
+  "monitored_text": "PCBWay Community Search title or content Search PCBWay PCB Instant Quote CNC | 3D Printing Login Sign Up More Notifications No notifications. My Profile My projects My Likes My Deals My Goods for Bazaar Settings Sign Out Projects Categories DIY Electronics Arduino Hardware Audio Computers & USB Breakout Board Projects Home Automation LED Displays & Matrices IoT Robotics View all categories By Source Files Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Tad Boy Color SummerCart64 - a fully open source N64 flashcart kv4p HT v1.7b Arduino RC engine sound & light controller with inertia simulation for ESP32 QuinLED-Dig-Uno Bike Fingerprint - PCB Solar Powered WiFi Weather Station V2.0 RIP-Felix PS3 Tantalizer Frog Boy Color View all source files projects Featured Projects Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Featured Source Files Video View all projects Questions Sponsorships PCBWay Future Innovators Program Feedback Blog Store PCB Design Contest - 9th Project Design Contest - 2026 KiCad PCB Design Contest - 8th Project Design Contest - 7th Project Design Contest - KiCad Design Contest - 6th Project Design Contest - 5th PCB Design Contest - 4th PCB Design Contest - Raspberry Pi Pico Contest - PCB Design Tutorial - 3rd PCB Design Contest - I CAN SOLDER Kit Contest - 2nd PCB Design Contest - 1st PCB Design Contest Add questions Create a project Please verify your email address so that you can enjoy our more comprehensive services. Verify Now Blog > Half-Bridge PCB Layout Guidelines for EMI Reduction Half-Bridge PCB Layout Guidelines for EMI Reduction by: Mila Dec 07,2026 <dynamic-value> <dynamic-value> Posted in PCB Design & Layout PCB layout DC-DC converter PCB layout buck converter PCB layout h bridge pcb EMI Reduction When designing a switching power supply, a good circuit design is only part of the job. PCB layout also plays a critical role in EMI performance, especially in half-bridge converters with fast switching transitions and high-frequency current loops. In this article, we'll look at several key PCB layout techniques based on an MPS technical document, including hot loop optimization, SW node area control, and input capacitor placement. The document also includes real-world EMI test results that show just how much layout details can affect radiation performance. You can find the complete PDF at the end of this article. 1. Why Are Half-Bridge Topologies Important in Low-Voltage DC-DC Converters? Common DC-DC converter topologies include Buck, Boost, and Buck-Boost. From the perspective of basic switching principles, the half-bridge is one of the fundamental building blocks behind many of these converters. A half-bridge consists of two switches, one high-side and one low-side, connected in series. The midpoint between them is called the SW node. By controlling the switching states and duty cycle of the two switches, the average voltage at the SW node can be adjusted. Under ideal conditions, its average voltage can be expressed as: (Basic half-bridge topology) Adding an inductor and capacitor to the switching stage creates a typical Buck converter. A Boost converter uses a different arrangement of the inductor and switching components to increase the output voltage. Four switches can also be combined to form a four-switch Buck-Boost converter. One important point from the MPS document is that understanding half-bridge switching principles helps explain how many common DC-DC converters operate. Rather than memorizing the circuit diagrams of different topologies, it is more useful to first understand how a half-bridge switches and how current flows through it. This makes it much easier to analyze other DC-DC converter circuits later. 2. Where Does EMI Come From? Focus on High dV/dt and dI/dt Let's take a Buck converter as an example. When analyzing EMI, two parameters deserve particular attention: dV/dt and dI/dt. (Buck converter circuit and key voltage and current waveforms) First, look at the voltage waveform at the SW node. When the switching transistors turn on and off, the voltage at the SW node changes rapidly, resulting in a high dV/dt. These fast voltage transitions can produce strong electric-field coupling. The resulting interference depends on factors such as the voltage swing, copper area of the switching node, and the distribution of nearby reference planes and conductors. Next, consider the switching currents through Q1 and Q2. During switching transitions, current can change rapidly, resulting in a high dI/dt. This generates a changing magnetic field. The strength of magnetic coupling is related to the current change rate, loop area, and current return path. (Magnetic dipole antenna illustration) The MPS document also includes an illustration of a magnetic dipole antenna. Here's an important concept: PCB traces and their return paths carrying high-frequency changing currents can act as radiating structures. When the forward current path and return path are far apart, the loop area increases, which generally leads to stronger magnetic-field radiation. Therefore, one of the key ways to reduce EMI is to minimize high-frequency current loop areas while controlling the copper area of high dV/dt switching nodes. This helps reduce unnecessary electric- and magnetic-field coupling. So, which loop should we focus on first during PCB layout? The answer is the hot loop. A hot loop generally refers to a critical closed current path that carries high-frequency pulsating current during switching transitions. Its location varies depending on the converter topology. Buck Topology In a Buck converter, the main hot loop consists of the input capacitor CIN, high-side switch Q1, and low-side switch Q2. This loop carries significant high-frequency pulsating current during switching, so the associated connections should be kept as short as possible. (Hot loop in a Buck topology) Boost Topology The hot loop in a Boost converter is located differently. It mainly involves the output capacitor COUT, switching transistor Q2, and diode or synchronous switch Q1. As with the Buck topology, these components should be placed close together to minimize the high-frequency current loop area. (Hot loop in a Boost topology) Inverting Buck Topology The hot loop in an inverting Buck converter also involves CIN, Q1, and Q2. However, because the output polarity is reversed, the positions of GND and VOUT differ from those in a conventional Buck converter. The component placement used for a standard Buck layout cannot simply be copied. (Hot loop in an inverting Buck topology) Four-Switch Buck-Boost Topology The four-switch Buck-Boost topology is more complex. It has two high-frequency current loops that need particular attention, one on the input side and the other on the output side. Both hot loops must be minimized rather than focusing on just one. (Two hot loops in a four-switch Buck-Boost topology) Once the hot loops of different topologies are identified, the PCB layout priorities become much clearer. The MPS document highlights two important requirements: 1. Minimize the CIN hot loop. Place input decoupling capacitors as close as possible to the switching devices. Keep the connecting traces short and wide to reduce parasitic inductance. 2. Control the SW node copper area. The SW node experiences rapid voltage transitions and has a high dV/dt. An unnecessarily large copper area can increase parasitic capacitance and electric-field coupling, so avoid expanding the SW copper simply to reduce resistance. (Optimized Buck converter PCB layout) My takeaway is that the concept of a hot loop sounds simple, but it is easy to overlook during actual PCB layout. Engineers often arrange components according to signal flow without giving enough consideration to the current paths during switching transitions. In power supply PCB layout, it is not enough to know where current flows from and to. You also need to understand which paths carry current during switching transitions and how that current returns. If you're unsure, refer to the recommended layout and reference designs provided by the IC manufacturer. 3. Real-World Test Results: Does PCB Layout Really Affect EMI? So far, we've discussed the underlying layout principles. Another particularly interesting part of the MPS document is its real-world testing, which compares how different layout approaches affect EMI performance. Let's start with a practical technique: symmetrical placement of input decoupling capacitors. In designs where this approach is suitable, multiple input decoupling capacitors can be distributed around the hot loop so that the associated high-frequency current paths are arranged to promote magnetic-field cancellation. (Symmetrical placement of input decoupling capacitors) (Magnetic-field directions generated by different current paths) As shown in the illustrations, the red and green arrows represent the directions of the corresponding current paths. With carefully arranged current paths, some of the resulting magnetic fields can point in opposite directions, reducing the overall magnetic radiation. Of course, the effectiveness of magnetic-field cancellation also depends on current magnitude, direction, loop area, and spatial arrangement. Simply placing capacitors symmetrically does not guarantee ideal cancellation. In addition to this technique, the document presents several sets of actual EMI test results. The tests were conducted using CISPR 25 horizontal polarization over a frequency range of 180 MHz to 960 MHz. The following factors were compared: VIN routing methods Distance between the filter and related components Treatment of the VIN layer Whether a high-frequency (HF) filter was added at the load side (Comparison of EMI test curves for different PCB layout configurations) Looking at the test curves together reveals an interesting result: even when the circuit topology and components remain unchanged, differences in PCB layout and routing can significantly affect radiation performance. The measured differences in some frequency bands approached 10 dB. This shows that PCB layout is not simply a matter of connecting components after circuit design is complete. It is an important part of achieving good EMI performance in switching power supplies. For a more accurate understanding of which layout performs better, it's worth examining the original test curves alongside their corresponding layout diagrams. Results under different test conditions should not be generalized without considering the specific setup. Conclusion Good PCB layout is essential for controlling EMI in half-bridge converters and other switching power supplies. Rather than focusing only on component connections, engineers should pay close attention to high-frequency current paths and switching nodes. The key is to minimize hot loop areas, keep SW node copper as small as practical, and arrange input decoupling capacitors to reduce parasitic effects and unwanted radiation. As the MPS test results demonstrate, even small P CB layout changes can make a noticeable difference in EMI performance. Understanding these principles early in the design process can help avoid unnecessary EMI issues during testing. Enter the year of your birth and check your Chinese Zodiac. Join us Wanna be a dedicated PCBWay writer? We definately look forward to having you with us. Submit for Publication Become Our Writer Leave a Comment ( 0 ) Share to: Previous：USB-C 5A Explained: How Type-C Pins Handle High Current Next：PCBWay Store NewArrival Product - Fiber Hot Jacket Remover Related articles Half-Bridge PCB Layout Guidelines for EMI Reduction Switching Power Supply PCB Design Guidelines and Best Practices What Is the Purpose of a 1MΩ Resistor in a Crystal Oscillator Circuit PCB Layout Guidelines for Better Soldering Quality Comments ( 0 ) Log in to post comments. Upload photo You can only upload 5 files in total. Each file cannot exceed 2MB. Supports JPG, JPEG, GIF, PNG, BMP 0 / 10000 It looks like you have not written anything. Please add a comment and try again. You can upload up to 5 images! Image size should not exceed 2MB! File format not supported! Post Comment View More Write for PCBWay Categories Select a Category Engineering Technical News PCB Layout Software Activities Help Center PCB Basic Information PCB Manufacturing Information PCB Design & Layout Flexible PCB Rigid-Flex PCB HDI PCB PCB Assembly Technology 3D Printing CNC Machining Sheet Metal Bending Countersink & Counterbore Hardware insertion Tapping Welding Sheet Cutting Injection Molding PCB Design Tutorial PCBWay Store Table of Contents HOT TAG PCB Printed Circuit Board PCB design PCB Board PCB layout Circuit Board Printed Circuit Boards PCB Design Tutorial PCB industry pcb manufacturing KiCad pcbway IF YOU MISSED IT 1 PCB Layout Design Process from Schematic to Manufacturing 2 Half-Bridge PCB Layout Guidelines for EMI Reduction 3 USB-C 5A Explained: How Type-C Pins Handle High Current 4 PCB Thermal Relief vs. Solid Connection: Why Use Thermal Relief Pads? 5 PCB Teardrops: Are They Necessary for PCB Vias? 6 PCB Routing and the Glass Weave Effect in High-Speed Designs 7 3 Common PCB Assembly Defects and How to Prevent Them 8 Differential Pair Length Matching: Is ±5mil Really Necessary? 9 LED Sizes and Package Dimensions for PCB Design The PCB Way that recognize the talent and effort of the best ELECTRONIC designers in the World. © COPYRIGHT 2019 About us Contact us Follow us on Share to Facebook Share to Twitter Share to Reddit Share to Linkedin Back to top",
+  "published_at": "2026-12-07T00:00:00+00:00",
+  "requested_url": "https://www.pcbway.com/blog/PCB_Design_Layout/Half_Bridge_PCB_Layout_Guidelines_for_EMI_Reduction_8ed2c326.html",
+  "schema_version": 2,
+  "sections": [
+    {
+      "hash": "dcefd3130f868c7cfe2e14a05161d2ea0ae97caa",
+      "heading": "Half-Bridge PCB Layout Guidelines for EMI Reduction",
+      "level": "h1",
+      "text": "Half-Bridge PCB Layout Guidelines for EMI Reduction by: Mila Dec 07,2026 <dynamic-value> <dynamic-value> Posted in PCB Design & Layout PCB layout DC-DC converter PCB layout buck converter PCB layout h bridge pcb EMI Reduction When designing a switching power supply, a good circuit design is only part of the job. PCB layout also plays a critical role in EMI performance, especially in half-bridge converters with fast switching transitions and high-frequency current loops. In this article, we'll look at several key PCB layout techniques based on an MPS technical document, including hot loop optimization, SW node area control, and input capacitor placement. The document also includes real-world EMI test results that show just how much layout details can affect radiation performance. You can find the complete PDF at the end of this article. 1. Why Are Half-Bridge Topologies Important in Low-Voltage DC-DC Converters? Common DC-DC converter topologies include Buck, Boost, and Buck-Boost. From the perspective of basic switching principles, the half-bridge is one of the fundamental building blocks behind many of these converters. A half-bridge consists of two switches, one high-side and on..."
+    },
+    {
+      "hash": "b6469a1ab6087f1a141b1ab43a40334f5923dce8",
+      "heading": "1. Why Are Half-Bridge Topologies Important in Low-Voltage DC-DC Converters?",
+      "level": "h2",
+      "text": "1. Why Are Half-Bridge Topologies Important in Low-Voltage DC-DC Converters? Common DC-DC converter topologies include Buck, Boost, and Buck-Boost. From the perspective of basic switching principles, the half-bridge is one of the fundamental building blocks behind many of these converters. A half-bridge consists of two switches, one high-side and one low-side, connected in series. The midpoint between them is called the SW node. By controlling the switching states and duty cycle of the two switches, the average voltage at the SW node can be adjusted. Under ideal conditions, its average voltage can be expressed as: (Basic half-bridge topology) Adding an inductor and capacitor to the switching stage creates a typical Buck converter. A Boost converter uses a different arrangement of the inductor and switching components to increase the output voltage. Four switches can also be combined to form a four-switch Buck-Boost converter. One important point from the MPS document is that understanding half-bridge switching principles helps explain how many common DC-DC converters operate."
+    },
+    {
+      "hash": "1c8e16b5203525b1b587608f365d236822c1e330",
+      "heading": "2. Where Does EMI Come From? Focus on High dV/dt and dI/dt",
+      "level": "h2",
+      "text": "2. Where Does EMI Come From? Focus on High dV/dt and dI/dt Let's take a Buck converter as an example. When analyzing EMI, two parameters deserve particular attention: dV/dt and dI/dt. (Buck converter circuit and key voltage and current waveforms) First, look at the voltage waveform at the SW node. When the switching transistors turn on and off, the voltage at the SW node changes rapidly, resulting in a high dV/dt. These fast voltage transitions can produce strong electric-field coupling. The resulting interference depends on factors such as the voltage swing, copper area of the switching node, and the distribution of nearby reference planes and conductors. Next, consider the switching currents through Q1 and Q2. During switching transitions, current can change rapidly, resulting in a high dI/dt. This generates a changing magnetic field. The strength of magnetic coupling is related to the current change rate, loop area, and current return path."
+    },
+    {
+      "hash": "16cbad991586872a15d11c00a35bac65c5258596",
+      "heading": "Buck Topology",
+      "level": "h3",
+      "text": "Buck Topology In a Buck converter, the main hot loop consists of the input capacitor CIN, high-side switch Q1, and low-side switch Q2. This loop carries significant high-frequency pulsating current during switching, so the associated connections should be kept as short as possible. (Hot loop in a Buck topology)"
+    },
+    {
+      "hash": "25d40364e667f7bbe57826f3533b63537d351723",
+      "heading": "Boost Topology",
+      "level": "h3",
+      "text": "Boost Topology The hot loop in a Boost converter is located differently. It mainly involves the output capacitor COUT, switching transistor Q2, and diode or synchronous switch Q1. As with the Buck topology, these components should be placed close together to minimize the high-frequency current loop area. (Hot loop in a Boost topology)"
+    },
+    {
+      "hash": "93b3d70c9f629ba1031249f30ed53271ca747352",
+      "heading": "Inverting Buck Topology",
+      "level": "h3",
+      "text": "Inverting Buck Topology The hot loop in an inverting Buck converter also involves CIN, Q1, and Q2. However, because the output polarity is reversed, the positions of GND and VOUT differ from those in a conventional Buck converter. The component placement used for a standard Buck layout cannot simply be copied. (Hot loop in an inverting Buck topology)"
+    },
+    {
+      "hash": "f3922a65669a267936b107fb740703937039a649",
+      "heading": "Four-Switch Buck-Boost Topology",
+      "level": "h3",
+      "text": "Four-Switch Buck-Boost Topology The four-switch Buck-Boost topology is more complex. It has two high-frequency current loops that need particular attention, one on the input side and the other on the output side. Both hot loops must be minimized rather than focusing on just one. (Two hot loops in a four-switch Buck-Boost topology) Once the hot loops of different topologies are identified, the PCB layout priorities become much clearer. The MPS document highlights two important requirements: 1. Minimize the CIN hot loop. Place input decoupling capacitors as close as possible to the switching devices. Keep the connecting traces short and wide to reduce parasitic inductance. 2. Control the SW node copper area. The SW node experiences rapid voltage transitions and has a high dV/dt. An unnecessarily large copper area can increase parasitic capacitance and electric-field coupling, so avoid expanding the SW copper simply to reduce resistance."
+    },
+    {
+      "hash": "7b5bfce2185262a643370518bf6b7583fc33fae0",
+      "heading": "3. Real-World Test Results: Does PCB Layout Really Affect EMI?",
+      "level": "h2",
+      "text": "3. Real-World Test Results: Does PCB Layout Really Affect EMI? So far, we've discussed the underlying layout principles. Another particularly interesting part of the MPS document is its real-world testing, which compares how different layout approaches affect EMI performance. Let's start with a practical technique: symmetrical placement of input decoupling capacitors. In designs where this approach is suitable, multiple input decoupling capacitors can be distributed around the hot loop so that the associated high-frequency current paths are arranged to promote magnetic-field cancellation. (Symmetrical placement of input decoupling capacitors) (Magnetic-field directions generated by different current paths) As shown in the illustrations, the red and green arrows represent the directions of the corresponding current paths. With carefully arranged current paths, some of the resulting magnetic fields can point in opposite directions, reducing the overall magnetic radiation. Of course, the effectiveness of magnetic-field cancellation also depends on current magnitude, direction, loop area, and spatial arrangement. Simply placing capacitors symmetrically does not guarantee ideal cancell..."
+    },
+    {
+      "hash": "7258431ead2c10d9b7b9dc05926a3045cfcc23e6",
+      "heading": "Conclusion",
+      "level": "h2",
+      "text": "Conclusion Good PCB layout is essential for controlling EMI in half-bridge converters and other switching power supplies. Rather than focusing only on component connections, engineers should pay close attention to high-frequency current paths and switching nodes. The key is to minimize hot loop areas, keep SW node copper as small as practical, and arrange input decoupling capacitors to reduce parasitic effects and unwanted radiation. As the MPS test results demonstrate, even small P CB layout changes can make a noticeable difference in EMI performance. Understanding these principles early in the design process can help avoid unnecessary EMI issues during testing."
+    },
+    {
+      "hash": "c40b0015a0050e7ef393dbc9cfd076a2a0122fc1",
+      "heading": "Related articles",
+      "level": "h3",
+      "text": "Related articles Half-Bridge PCB Layout Guidelines for EMI Reduction Switching Power Supply PCB Design Guidelines and Best Practices What Is the Purpose of a 1MΩ Resistor in a Crystal Oscillator Circuit PCB Layout Guidelines for Better Soldering Quality"
+    }
+  ],
+  "sitemap_lastmod": "",
+  "status": 200,
+  "structure_hash": "51cc68424d79fae1ab123fa16bb2b489f8c53807",
+  "text_excerpt": "PCBWay Community Search title or content Search PCBWay PCB Instant Quote CNC | 3D Printing Login Sign Up More Notifications No notifications. My Profile My projects My Likes My Deals My Goods for Bazaar Settings Sign Out Projects Categories DIY Electronics Arduino Hardware Audio Computers & USB Breakout Board Projects Home Automation LED Displays & Matrices IoT Robotics View all categories By Source Files Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Tad Boy Color SummerCart64 - a fully open source N64 flashcart kv4p HT v1.7b Arduino RC engine sound & light controller with inertia simulation for ESP32 QuinLED-Dig-Uno Bike Fingerprint - PCB Solar Powered WiFi Weather Station V2.0 RIP-Felix PS3 Tantalizer Frog Boy Color View all source files projects Featured Projects Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Featured Source Files Video View all projects Questions Sponsorships PCBWay Future Innovators Program Feedback Blog Store PCB Design Contest - 9th Project Design Contest - 2026 KiCad PCB Design...",
+  "text_hash": "226711a94a32c5e560e8a3b8457164e8b479e2a2",
+  "title": "Half-Bridge PCB Layout Guidelines for EMI Reduction - PCB Design & Layout - PCBway",
+  "url": "https://www.pcbway.com/blog/PCB_Design_Layout/Half_Bridge_PCB_Layout_Guidelines_for_EMI_Reduction_8ed2c326.html"
+}
