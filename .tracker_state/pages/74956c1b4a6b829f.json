@@ -1,0 +1,249 @@
+{
+  "canonical": "",
+  "category": "content",
+  "competitor": "PCBWay",
+  "ctas": [
+    {
+      "href": "https://www.pcbway.com/orderonline.aspx",
+      "text": "PCB Instant Quote"
+    },
+    {
+      "href": "javascript:void(0)",
+      "text": "Sign Up"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "By Source Files"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "View all source files projects"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "Source Files"
+    },
+    {
+      "href": "https://www.pcbway.com/pcbdesign/quotelayout",
+      "text": "PCB layout"
+    },
+    {
+      "href": "https://www.pcbway.com/pcbdesign/quotelayout",
+      "text": "Get Free Layout Quote"
+    },
+    {
+      "href": "https://www.pcbway.com/blog/club-publish.html",
+      "text": "Submit for Publication"
+    },
+    {
+      "href": "https://www.pcbway.com/blog/Activities/Submit_for_Publication___Now_I_Write_Articles_in_PCBWay.html",
+      "text": "Write for PCBWay"
+    },
+    {
+      "href": "https://www.pcbway.com/blog?tag=PCB+industry",
+      "text": "PCB industry"
+    },
+    {
+      "href": "https://www.pcbway.com/contact.html",
+      "text": "Contact us"
+    }
+  ],
+  "discovered_via": "links",
+  "fetched_at": "2026-12-10T15:29:24+00:00",
+  "final_url": "https://www.pcbway.com/blog/PCB_Design_Layout/MOSFET_Pin_Layout_Explained_What_Is_the_Fourth_Pin_in_a_TO_247_4_Package_8701d666.html",
+  "first_seen_at": "2026-12-10T15:29:24+00:00",
+  "h1": "MOSFET Pin Layout Explained: What Is the Fourth Pin in a TO-247-4 Package?",
+  "headings": [
+    {
+      "level": "h1",
+      "text": "MOSFET Pin Layout Explained: What Is the Fourth Pin in a TO-247-4 Package?"
+    },
+    {
+      "level": "h2",
+      "text": "1. Understanding the Problem with a Conventional 3-Pin MOSFET"
+    },
+    {
+      "level": "h2",
+      "text": "2. The 4-Pin MOSFET: What Is the Kelvin Source?"
+    },
+    {
+      "level": "h3",
+      "text": "Turn-On Loss (Eon)"
+    },
+    {
+      "level": "h3",
+      "text": "Turn-Off Loss (Eoff)"
+    },
+    {
+      "level": "h2",
+      "text": "3. MOSFET PCB Layout: How to Use the Kelvin Source Correctly"
+    },
+    {
+      "level": "h3",
+      "text": "Use the KS Pin as the Gate-Drive Reference"
+    },
+    {
+      "level": "h3",
+      "text": "Place the Gate Resistor Close to the MOSFET"
+    },
+    {
+      "level": "h3",
+      "text": "Keep the Power and Gate-Drive Return Paths Separate"
+    },
+    {
+      "level": "h2",
+      "text": "Final Thoughts"
+    },
+    {
+      "level": "h3",
+      "text": "Related articles"
+    }
+  ],
+  "images": [
+    {
+      "alt": "",
+      "src": "/project/img/images/avatar/user-pic.png"
+    },
+    {
+      "alt": "",
+      "src": "/project/img/images/loading-pro.gif"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3.us-west-2.amazonaws.com/web/23/10/03/1152415436848m.jpeg"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3.us-west-2.amazonaws.com/web/25/02/01/195239553dd028d967de6453aa74b91ac0e5423e73248m.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3-us-west-2.amazonaws.com/web/21/08/30/1823256917346m.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/08/1723585656f7728bb8ea24597a2a405f621b453c51875t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/08/1727036224812d1824913463ea85195261a7f80844865t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/08/172821678b97a212bde91477799414544f94ad6770324t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/08/1731306675ffa12a903c247eda710da30d4e57cc34821t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/08/17314556342d607c4088e4e8dbc907e33da2f91725848t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/08/1734188173e102b8d8da444e087d6ca23d6a9392f3388t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/10/1018109482c46bf387c1d432e9431eb2d50e8f9693421t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/10/1019437495217e674b73849acbeb5f8bf61a164d35643t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/10/102237864b902c3260c094c728c848118e58a14977508t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/10/1023393879cc75123b59a45f7b4df23b614c3084f1842t.png"
+    },
+    {
+      "alt": "",
+      "src": "/img/images/note-tips.png"
+    }
+  ],
+  "meta_description": "",
+  "modified_at": "",
+  "monitored_text": "PCBWay Community Search title or content Search PCBWay PCB Instant Quote CNC | 3D Printing Login Sign Up More Notifications No notifications. My Profile My projects My Likes My Deals My Goods for Bazaar Settings Sign Out Projects Categories DIY Electronics Arduino Hardware Audio Computers & USB Breakout Board Projects Home Automation LED Displays & Matrices IoT Robotics View all categories By Source Files Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Tad Boy Color SummerCart64 - a fully open source N64 flashcart kv4p HT v1.7b Arduino RC engine sound & light controller with inertia simulation for ESP32 QuinLED-Dig-Uno Bike Fingerprint - PCB Solar Powered WiFi Weather Station V2.0 RIP-Felix PS3 Tantalizer Frog Boy Color View all source files projects Featured Projects Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Featured Source Files Video View all projects Questions Sponsorships PCBWay Future Innovators Program Feedback Blog Store PCB Design Contest - 9th Project Design Contest - 2026 KiCad PCB Design Contest - 8th Project Design Contest - 7th Project Design Contest - KiCad Design Contest - 6th Project Design Contest - 5th PCB Design Contest - 4th PCB Design Contest - Raspberry Pi Pico Contest - PCB Design Tutorial - 3rd PCB Design Contest - I CAN SOLDER Kit Contest - 2nd PCB Design Contest - 1st PCB Design Contest Add questions Create a project Please verify your email address so that you can enjoy our more comprehensive services. Verify Now Blog > MOSFET Pin Layout Explained: What Is the Fourth Pin in a TO-247-4 Package? MOSFET Pin Layout Explained: What Is the Fourth Pin in a TO-247-4 Package? by: Mila Dec 08,2026 <dynamic-value> <dynamic-value> Posted in PCB Design & Layout MOSFET pin layout MOSFET circuit 4 pin mosfet MOSFET PCB layout Most MOSFETs have three pins: Gate (G), Drain (D), and Source (S). So, what happens when you come across a MOSFET with four pins? What is the extra pin for, and why do some power MOSFETs use a four-pin package? The answer lies in a small but important detail: Kelvin Source. This additional connection helps reduce the effects of common-source inductance, providing a more stable gate-drive voltage and improving switching performance. In this article, we'll explore the differences between 3-pin and 4-pin MOSFETs, explain how Kelvin Source works, and discuss the key PCB layout considerations when using a 4-pin MOSFET. (TO-247-4 Package) The extra pin is designed to address common-source inductance in high-power, high-frequency switching applications. It helps improve gate-drive stability and reduce switching losses. Let's take a closer look at how it works and why it matters. 1. Understanding the Problem with a Conventional 3-Pin MOSFET Before explaining the fourth pin, let's first look at how a conventional three-pin MOSFET works. A MOSFET is a voltage-controlled device. Ideally, when a suitable square-wave voltage is applied to its gate, it should switch rapidly between its ON and OFF states. (MOSFET Driver Schematic) However, real-world switching behavior is not quite that simple. 1. One of the problems comes from parasitic inductance inside the MOSFET. 2. Inside the MOSFET package, bonding wires connect the semiconductor die to the external terminals<dynamic-value> any conductor, these wires have parasitic inductance. When the current changes rapidly, this inductance generates an induced voltage. In a conventional three-pin package, the power source and the gate driver's reference connection share part of the same source-current path. As a result, changes in power current can affect the gate-drive voltage. Let's look at what happens during turn-on. The gate driver IC applies a 15 V drive voltage. Ideally, this voltage should appear directly between the MOSFET's gate and source. However, the drain current (ID) is rising rapidly. Its high di/dt generates a voltage across the shared source parasitic inductance (L): (Schematic Diagram of a Common-Source Inductor and Induced Voltage) As shown in the diagram, this induced voltage opposes part of the gate-drive voltage. Therefore, the actual gate-to-source voltage (VGS) at the semiconductor die becomes: In other words, even though the gate driver outputs 15 V, the voltage actually reaching the MOSFET die can be noticeably lower due to the voltage drop across the common-source inductance. What happens next? A reduced effective gate-drive voltage can prevent the MOSFET from turning on fully and slow down its switching transition, potentially increasing switching losses. This problem becomes particularly important in high-frequency, high-current applications, especially those using SiC MOSFETs. 2. The 4-Pin MOSFET: What Is the Kelvin Source? To address the common-source inductance problem, some MOSFETs use a four-pin package, such as TO-247-4. The additional terminal is called the Kelvin Source (KS). Some manufacturers also refer to it as Source Sense (SS). Its main purpose is to separate the gate-drive return path from the high-current power source path, preventing both from sharing the same parasitic inductance. （TO-247-4 Package Pinout Diagram） Let's look at the pin configuration of a typical TO-247-4 MOSFET: D: Drain S: Power Source KS: Kelvin Source G: Gate Note that pin numbering and arrangements may vary between manufacturers and devices. Always check the corresponding datasheet before designing a circuit or PCB. The key idea is to separate the gate-drive current loop from the power-current loop. As shown in the diagram, the gate-drive voltage (VDRV) is applied between the Gate (G) and Kelvin Source (KS). Internally, the Kelvin Source has a separate connection to the source region of the semiconductor die. It bypasses the shared power-source connection path that carries the large drain current. (Schematic Diagram of Internal Connections in a Kelvin Source) What does this mean? The power current (ID) no longer flows through the shared source path of the gate-drive circuit. Although transient current still flows in the gate-drive loop as the gate capacitance charges and discharges, the voltage drop caused by power-current changes across the common-source inductance no longer directly affects the gate-drive voltage. As a result, the gate driver has a more stable reference potential, and the actual VGS at the MOSFET die is closer to the intended drive voltage (VDRV). This helps the MOSFET achieve more predictable switching behavior and reduces energy losses during switching. Toshiba's comparison tests on its newer-generation SiC MOSFETs demonstrate the benefits of this approach. Under inductive-load test conditions of VDD = 800 V and ID = 20 A, the TO-247-4 package showed significant switching-loss improvements compared with the conventional three-pin TO-247 package. Turn-On Loss (Eon) Compared with the conventional TO-247 three-pin package, the TO-247-4 package achieved an approximately 40% reduction in turn-on loss. As shown in the waveform comparison, the drain current rises more quickly with the four-pin package, indicating an improved turn-on transition. (TO-247-3 and TO-247-4 waveform comparison) Turn-Off Loss (Eoff) The four-pin package also performed better during turn-off, achieving an approximately 34% reduction in turn-off loss. (TO-247-3 and TO-247-4 turn-off loss comparsion) These results come from a specific device and test setup. They do not mean that every 4-pin MOSFET will achieve the same reduction in switching losses. Nevertheless, in power systems ranging from several hundred watts to over a kilowatt, lower switching losses can reduce MOSFET heat generation and provide more room to improve overall efficiency, optimize thermal management, and increase power density. This is one reason why Kelvin Source technology is widely valued in applications such as server power supplies, telecommunications power systems, and solar inverters. MOSFETs can be connected in different configurations to achieve specific circuit functions. For example, connecting two MOSFETs back-to-back can provide bidirectional switching and block current flow in both directions when the devices are off. Learn more about why two MOSFETs are connected back-to-back in a MOSFET circuit . 3. MOSFET PCB Layout: How to Use the Kelvin Source Correctly A four-pin MOSFET can offer significant advantages, but proper PCB design is essential to make the most of them. The main principle is simple: Keep the gate-drive loop and power-current loop separate, and avoid sharing their return paths. For hardware engineers, understanding the purpose of the fourth pin helps guide several important MOSFET PCB layout decisions. Use the KS Pin as the Gate-Drive Reference The ground or return terminal of the gate driver should connect to the Kelvin Source rather than an arbitrary point on the power-source copper area. This prevents voltage fluctuations caused by power-current changes in the source path from affecting the gate-drive signal. Place the Gate Resistor Close to the MOSFET Place the gate resistor as close as practical to the MOSFET's G pin, while keeping the loop between G and KS short and compact. A smaller gate-drive loop generally helps reduce parasitic inductance and susceptibility to external interference. Keep the Power and Gate-Drive Return Paths Separate The power current flows through the S pin and its corresponding power return path, while the gate-drive current flows through a separate loop formed by G and KS. On the PCB, avoid routing these two loops so that they merge and share a long section of return trace. Doing so can reintroduce unwanted parasitic inductance. In addition, keep the G and KS traces short and compact. Routing them close to each other can help minimize the loop area. Don't focus only on making the traces wider. For the gate-drive loop, minimizing parasitic inductance and maintaining a compact current path are more important than simply increasing trace width. (PCB Layout Example) Final Thoughts The fourth pin on a 4-pin MOSFET may look like a small packaging change, but it addresses an important challenge in high-speed, high-current switching applications. By providing a separate Kelvin Source connection, a 4-pin MOSFET helps isolate the gate-drive loop from power-current-induced voltage fluctuations. This improves gate-drive stability and can reduce switching losses, especially in demanding power electronics applications. However, using a Kelvin Source MOSFET effectively also depends on proper PCB layout . Keeping the gate-drive loop short and compact, using KS as the gate-drive return reference, and separating the power and drive-current paths are essential to achieving its full benefits. Enter the year of your birth and check your Chinese Zodiac. Get Free Layout Quote Join us Wanna be a dedicated PCBWay writer? We definately look forward to having you with us. Submit for Publication Become Our Writer Leave a Comment ( 0 ) Share to: Previous：Why Standard PBT IDC Box Headers Melt in Lead-Free Reflow (Real PCB Failure + PA6T vs PA9T Bench Data) Next：A practical guide to measuring ESD mats, wrist straps and garments in PCB assembly, with real meter readings and the ANSI/ESD S20.20 limits. Related articles MOSFET Pin Layout Explained: What Is the Fourth Pin in a TO-247-4 Package? Why Are Two MOSFETs Connected Back-to-Back in a MOSFET Circuit? Comments ( 0 ) Log in to post comments. Upload photo You can only upload 5 files in total. Each file cannot exceed 2MB. Supports JPG, JPEG, GIF, PNG, BMP 0 / 10000 It looks like you have not written anything. Please add a comment and try again. You can upload up to 5 images! Image size should not exceed 2MB! File format not supported! Post Comment View More Write for PCBWay Categories Select a Category Engineering Technical News PCB Layout Software Activities Help Center PCB Basic Information PCB Manufacturing Information PCB Design & Layout Flexible PCB Rigid-Flex PCB HDI PCB PCB Assembly Technology 3D Printing CNC Machining Sheet Metal Bending Countersink & Counterbore Hardware insertion Tapping Welding Sheet Cutting Injection Molding PCB Design Tutorial PCBWay Store Table of Contents HOT TAG PCB Printed Circuit Board PCB design PCB Board PCB layout Circuit Board Printed Circuit Boards PCB Design Tutorial PCB industry pcb manufacturing KiCad pcbway IF YOU MISSED IT 1 PCB Layout Design Process from Schematic to Manufacturing 2 PCB Layout Guidelines for EMC Compliance: Part 1 – PCB Stackup Design 3 MOSFET Pin Layout Explained: What Is the Fourth Pin in a TO-247-4 Package? 4 Half-Bridge PCB Layout Guidelines for EMI Reduction 5 USB-C 5A Explained: How Type-C Pins Handle High Current 6 PCB Thermal Relief vs. Solid Connection: Why Use Thermal Relief Pads? 7 PCB Teardrops: Are They Necessary for PCB Vias? 8 PCB Routing and the Glass Weave Effect in High-Speed Designs 9 3 Common PCB Assembly Defects and How to Prevent Them The PCB Way that recognize the talent and effort of the best ELECTRONIC designers in the World. © COPYRIGHT 2019 About us Contact us Follow us on Share to Facebook Share to Twitter Share to Reddit Share to Linkedin Back to top",
+  "published_at": "2026-12-08T00:00:00+00:00",
+  "requested_url": "https://www.pcbway.com/blog/PCB_Design_Layout/MOSFET_Pin_Layout_Explained_What_Is_the_Fourth_Pin_in_a_TO_247_4_Package_8701d666.html",
+  "schema_version": 2,
+  "sections": [
+    {
+      "hash": "c84c4999961cb917778942aa02cca7e81e09a660",
+      "heading": "MOSFET Pin Layout Explained: What Is the Fourth Pin in a TO-247-4 Package?",
+      "level": "h1",
+      "text": "MOSFET Pin Layout Explained: What Is the Fourth Pin in a TO-247-4 Package? by: Mila Dec 08,2026 <dynamic-value> <dynamic-value> Posted in PCB Design & Layout MOSFET pin layout MOSFET circuit 4 pin mosfet MOSFET PCB layout Most MOSFETs have three pins: Gate (G), Drain (D), and Source (S). So, what happens when you come across a MOSFET with four pins? What is the extra pin for, and why do some power MOSFETs use a four-pin package? The answer lies in a small but important detail: Kelvin Source. This additional connection helps reduce the effects of common-source inductance, providing a more stable gate-drive voltage and improving switching performance. In this article, we'll explore the differences between 3-pin and 4-pin MOSFETs, explain how Kelvin Source works, and discuss the key PCB layout considerations when using a 4-pin MOSFET. (TO-247-4 Package) The extra pin is designed to address common-source inductance in high-power, high-frequency switching applications. It helps improve gate-drive stability and reduce switching losses. Let's take a closer look at how it works and why it matters. 1. Understanding the Problem with a Conventional 3-Pin MOSFET Before explaining the fourth p..."
+    },
+    {
+      "hash": "c8caf7fca636472419452031c53f5819a1b4814d",
+      "heading": "1. Understanding the Problem with a Conventional 3-Pin MOSFET",
+      "level": "h2",
+      "text": "1. Understanding the Problem with a Conventional 3-Pin MOSFET Before explaining the fourth pin, let's first look at how a conventional three-pin MOSFET works. A MOSFET is a voltage-controlled device. Ideally, when a suitable square-wave voltage is applied to its gate, it should switch rapidly between its ON and OFF states. (MOSFET Driver Schematic) However, real-world switching behavior is not quite that simple. 1. One of the problems comes from parasitic inductance inside the MOSFET. 2. Inside the MOSFET package, bonding wires connect the semiconductor die to the external terminals<dynamic-value> any conductor, these wires have parasitic inductance. When the current changes rapidly, this inductance generates an induced voltage. In a conventional three-pin package, the power source and the gate driver's reference connection share part of the same source-current path. As a result, changes in power current can affect the gate-drive voltage."
+    },
+    {
+      "hash": "576fddd4fa9c8c2032bcaf2f2b162f3c91230a25",
+      "heading": "2. The 4-Pin MOSFET: What Is the Kelvin Source?",
+      "level": "h2",
+      "text": "2. The 4-Pin MOSFET: What Is the Kelvin Source? To address the common-source inductance problem, some MOSFETs use a four-pin package, such as TO-247-4. The additional terminal is called the Kelvin Source (KS). Some manufacturers also refer to it as Source Sense (SS). Its main purpose is to separate the gate-drive return path from the high-current power source path, preventing both from sharing the same parasitic inductance. （TO-247-4 Package Pinout Diagram） Let's look at the pin configuration of a typical TO-247-4 MOSFET: D: Drain S: Power Source KS: Kelvin Source G: Gate Note that pin numbering and arrangements may vary between manufacturers and devices. Always check the corresponding datasheet before designing a circuit or PCB."
+    },
+    {
+      "hash": "b5b5a1c0e9a45e9ed71cc164e1c7f6a195e12ecd",
+      "heading": "Turn-On Loss (Eon)",
+      "level": "h3",
+      "text": "Turn-On Loss (Eon) Compared with the conventional TO-247 three-pin package, the TO-247-4 package achieved an approximately 40% reduction in turn-on loss. As shown in the waveform comparison, the drain current rises more quickly with the four-pin package, indicating an improved turn-on transition. (TO-247-3 and TO-247-4 waveform comparison)"
+    },
+    {
+      "hash": "de642d3d06613c79824fa3a342e6d3fbaa403518",
+      "heading": "Turn-Off Loss (Eoff)",
+      "level": "h3",
+      "text": "Turn-Off Loss (Eoff) The four-pin package also performed better during turn-off, achieving an approximately 34% reduction in turn-off loss. (TO-247-3 and TO-247-4 turn-off loss comparsion) These results come from a specific device and test setup. They do not mean that every 4-pin MOSFET will achieve the same reduction in switching losses. Nevertheless, in power systems ranging from several hundred watts to over a kilowatt, lower switching losses can reduce MOSFET heat generation and provide more room to improve overall efficiency, optimize thermal management, and increase power density. This is one reason why Kelvin Source technology is widely valued in applications such as server power supplies, telecommunications power systems, and solar inverters. MOSFETs can be connected in different configurations to achieve specific circuit functions. For example, connecting two MOSFETs back-to-back can provide bidirectional switching and block current flow in both directions when the devices are off. Learn more about why two MOSFETs are connected back-to-back in a MOSFET circuit ."
+    },
+    {
+      "hash": "80f48dce48b557fdb63cfae85b6e483e1bbdb557",
+      "heading": "3. MOSFET PCB Layout: How to Use the Kelvin Source Correctly",
+      "level": "h2",
+      "text": "3. MOSFET PCB Layout: How to Use the Kelvin Source Correctly A four-pin MOSFET can offer significant advantages, but proper PCB design is essential to make the most of them. The main principle is simple: Keep the gate-drive loop and power-current loop separate, and avoid sharing their return paths. For hardware engineers, understanding the purpose of the fourth pin helps guide several important MOSFET PCB layout decisions."
+    },
+    {
+      "hash": "f62b69d6c934b3721b03182b08244648e626c070",
+      "heading": "Use the KS Pin as the Gate-Drive Reference",
+      "level": "h3",
+      "text": "Use the KS Pin as the Gate-Drive Reference The ground or return terminal of the gate driver should connect to the Kelvin Source rather than an arbitrary point on the power-source copper area. This prevents voltage fluctuations caused by power-current changes in the source path from affecting the gate-drive signal."
+    },
+    {
+      "hash": "3e90b794d64de235e543ac6a2fab651ef77fd938",
+      "heading": "Place the Gate Resistor Close to the MOSFET",
+      "level": "h3",
+      "text": "Place the Gate Resistor Close to the MOSFET Place the gate resistor as close as practical to the MOSFET's G pin, while keeping the loop between G and KS short and compact. A smaller gate-drive loop generally helps reduce parasitic inductance and susceptibility to external interference."
+    },
+    {
+      "hash": "c498d992233c22f1d3b60e4da3e0d82fcff9819e",
+      "heading": "Keep the Power and Gate-Drive Return Paths Separate",
+      "level": "h3",
+      "text": "Keep the Power and Gate-Drive Return Paths Separate The power current flows through the S pin and its corresponding power return path, while the gate-drive current flows through a separate loop formed by G and KS. On the PCB, avoid routing these two loops so that they merge and share a long section of return trace. Doing so can reintroduce unwanted parasitic inductance. In addition, keep the G and KS traces short and compact. Routing them close to each other can help minimize the loop area. Don't focus only on making the traces wider. For the gate-drive loop, minimizing parasitic inductance and maintaining a compact current path are more important than simply increasing trace width. (PCB Layout Example)"
+    },
+    {
+      "hash": "580173a2e873279b218d470cfca54ffcaef60c72",
+      "heading": "Final Thoughts",
+      "level": "h2",
+      "text": "Final Thoughts The fourth pin on a 4-pin MOSFET may look like a small packaging change, but it addresses an important challenge in high-speed, high-current switching applications. By providing a separate Kelvin Source connection, a 4-pin MOSFET helps isolate the gate-drive loop from power-current-induced voltage fluctuations. This improves gate-drive stability and can reduce switching losses, especially in demanding power electronics applications. However, using a Kelvin Source MOSFET effectively also depends on proper PCB layout . Keeping the gate-drive loop short and compact, using KS as the gate-drive return reference, and separating the power and drive-current paths are essential to achieving its full benefits."
+    },
+    {
+      "hash": "25f23ffff4c2cdc40804dfaeee9ad321f237a8c0",
+      "heading": "Related articles",
+      "level": "h3",
+      "text": "Related articles MOSFET Pin Layout Explained: What Is the Fourth Pin in a TO-247-4 Package? Why Are Two MOSFETs Connected Back-to-Back in a MOSFET Circuit?"
+    }
+  ],
+  "sitemap_lastmod": "",
+  "status": 200,
+  "structure_hash": "4d3000e6397ea37cebf74aac725064303380de38",
+  "text_excerpt": "PCBWay Community Search title or content Search PCBWay PCB Instant Quote CNC | 3D Printing Login Sign Up More Notifications No notifications. My Profile My projects My Likes My Deals My Goods for Bazaar Settings Sign Out Projects Categories DIY Electronics Arduino Hardware Audio Computers & USB Breakout Board Projects Home Automation LED Displays & Matrices IoT Robotics View all categories By Source Files Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Tad Boy Color SummerCart64 - a fully open source N64 flashcart kv4p HT v1.7b Arduino RC engine sound & light controller with inertia simulation for ESP32 QuinLED-Dig-Uno Bike Fingerprint - PCB Solar Powered WiFi Weather Station V2.0 RIP-Felix PS3 Tantalizer Frog Boy Color View all source files projects Featured Projects Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Featured Source Files Video View all projects Questions Sponsorships PCBWay Future Innovators Program Feedback Blog Store PCB Design Contest - 9th Project Design Contest - 2026 KiCad PCB Design...",
+  "text_hash": "1b5e782104cbce343bbe7796b4f66d0fe2f36c8b",
+  "title": "MOSFET Pin Layout Explained: What Is the Fourth Pin in a TO-247-4 Package? - PCB Design & Layout - PCBway",
+  "url": "https://www.pcbway.com/blog/PCB_Design_Layout/MOSFET_Pin_Layout_Explained_What_Is_the_Fourth_Pin_in_a_TO_247_4_Package_8701d666.html"
+}

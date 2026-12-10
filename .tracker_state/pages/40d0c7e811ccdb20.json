@@ -1,0 +1,269 @@
+{
+  "canonical": "",
+  "category": "content",
+  "competitor": "PCBWay",
+  "ctas": [
+    {
+      "href": "https://www.pcbway.com/orderonline.aspx",
+      "text": "PCB Instant Quote"
+    },
+    {
+      "href": "javascript:void(0)",
+      "text": "Sign Up"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "By Source Files"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "View all source files projects"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "Source Files"
+    },
+    {
+      "href": "https://www.pcbway.com/pcbdesign/quotedesign",
+      "text": "PCB EMC design"
+    },
+    {
+      "href": "https://www.pcbway.com/pcbdesign/quotelayout",
+      "text": "PCB layout"
+    },
+    {
+      "href": "https://www.pcbway.com/pcbdesign/quotelayout",
+      "text": "Get Free Layout Quote"
+    },
+    {
+      "href": "https://www.pcbway.com/blog/club-publish.html",
+      "text": "Submit for Publication"
+    },
+    {
+      "href": "https://www.pcbway.com/blog/Activities/Submit_for_Publication___Now_I_Write_Articles_in_PCBWay.html",
+      "text": "Write for PCBWay"
+    },
+    {
+      "href": "https://www.pcbway.com/blog?tag=PCB+industry",
+      "text": "PCB industry"
+    },
+    {
+      "href": "https://www.pcbway.com/contact.html",
+      "text": "Contact us"
+    }
+  ],
+  "discovered_via": "links",
+  "fetched_at": "2026-12-10T15:29:23+00:00",
+  "final_url": "https://www.pcbway.com/blog/PCB_Design_Layout/PCB_Layout_Guidelines_for_EMC_Compliance_Part_1_PCB_Stackup_Design_f8ffb38a.html",
+  "first_seen_at": "2026-12-10T15:29:23+00:00",
+  "h1": "PCB Layout Guidelines for EMC Compliance: Part 1 – PCB Stackup Design",
+  "headings": [
+    {
+      "level": "h1",
+      "text": "PCB Layout Guidelines for EMC Compliance: Part 1 – PCB Stackup Design"
+    },
+    {
+      "level": "h2",
+      "text": "1. Determining the Number of PCB Layers"
+    },
+    {
+      "level": "h3",
+      "text": "1.1 Power and Ground Plane Requirements"
+    },
+    {
+      "level": "h3",
+      "text": "1.2 Signal Layer Requirements"
+    },
+    {
+      "level": "h3",
+      "text": "1.3 Balancing EMC Performance and Cost"
+    },
+    {
+      "level": "h2",
+      "text": "2. Arranging Power, Ground, and Signal Layers"
+    },
+    {
+      "level": "h3",
+      "text": "2.1 Plane Impedance and Coupling Between Power and Ground"
+    },
+    {
+      "level": "h3",
+      "text": "2.2 Power Planes and Ground Planes as Signal References"
+    },
+    {
+      "level": "h3",
+      "text": "2.3 Key PCB Layout and Stackup Design Principles"
+    },
+    {
+      "level": "h2",
+      "text": "3. Common PCB Stackup Examples"
+    },
+    {
+      "level": "h3",
+      "text": "3.1 Four-Layer PCB Stackup"
+    },
+    {
+      "level": "h3",
+      "text": "3.2 Six-Layer PCB Stackup"
+    },
+    {
+      "level": "h3",
+      "text": "3.3 Eight-Layer and Higher-Layer-Count PCBs"
+    },
+    {
+      "level": "h2",
+      "text": "Conclusion"
+    },
+    {
+      "level": "h3",
+      "text": "Related articles"
+    }
+  ],
+  "images": [
+    {
+      "alt": "",
+      "src": "/project/img/images/avatar/user-pic.png"
+    },
+    {
+      "alt": "",
+      "src": "/project/img/images/loading-pro.gif"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3.us-west-2.amazonaws.com/web/23/10/03/1152415436848m.jpeg"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3.us-west-2.amazonaws.com/web/25/02/01/195239553dd028d967de6453aa74b91ac0e5423e73248m.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3-us-west-2.amazonaws.com/web/21/08/30/1823256917346m.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/10/14494850355f16bdb589449ccaa529fdc041229450616t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/10/1452588668b4b325af1104878bf9e3081b24f4fc53076t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/10/150106504da17a244d98d488390e92f38d6478c9a2710t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/10/145448784b241f9bedfe14618ada70dec657873915036t.png"
+    },
+    {
+      "alt": "",
+      "src": "/img/images/note-tips.png"
+    }
+  ],
+  "meta_description": "",
+  "modified_at": "",
+  "monitored_text": "PCBWay Community Search title or content Search PCBWay PCB Instant Quote CNC | 3D Printing Login Sign Up More Notifications No notifications. My Profile My projects My Likes My Deals My Goods for Bazaar Settings Sign Out Projects Categories DIY Electronics Arduino Hardware Audio Computers & USB Breakout Board Projects Home Automation LED Displays & Matrices IoT Robotics View all categories By Source Files Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Tad Boy Color SummerCart64 - a fully open source N64 flashcart kv4p HT v1.7b Arduino RC engine sound & light controller with inertia simulation for ESP32 QuinLED-Dig-Uno Bike Fingerprint - PCB Solar Powered WiFi Weather Station V2.0 RIP-Felix PS3 Tantalizer Frog Boy Color View all source files projects Featured Projects Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Featured Source Files Video View all projects Questions Sponsorships PCBWay Future Innovators Program Feedback Blog Store PCB Design Contest - 9th Project Design Contest - 2026 KiCad PCB Design Contest - 8th Project Design Contest - 7th Project Design Contest - KiCad Design Contest - 6th Project Design Contest - 5th PCB Design Contest - 4th PCB Design Contest - Raspberry Pi Pico Contest - PCB Design Tutorial - 3rd PCB Design Contest - I CAN SOLDER Kit Contest - 2nd PCB Design Contest - 1st PCB Design Contest Add questions Create a project Please verify your email address so that you can enjoy our more comprehensive services. Verify Now Blog > PCB Layout Guidelines for EMC Compliance: Part 1 – PCB Stackup Design PCB Layout Guidelines for EMC Compliance: Part 1 – PCB Stackup Design by: Mila Dec 10,2026 <dynamic-value> <dynamic-value> Posted in PCB Design & Layout EMC Compliance PCB Layout PCB stackup PCB ground plane PCB EMC design A proper PCB stackup is essential for achieving EMC compliance. The arrangement of signal layers, power planes, and ground planes affects signal return paths, power distribution, and electromagnetic interference (EMI). In PCB EMC design , selecting the right number of layers and arranging them properly can help reduce unwanted coupling and improve overall board performance. This guide explains the key considerations for PCB stackup design, along with common examples for four-layer, six-layer, and higher-layer-count boards. 1. Determining the Number of PCB Layers The required number of PCB layers depends on several factors, including power requirements, signal routing density, EMC targets, and manufacturing cost. Adding more layers does not automatically improve EMC performance. The stackup should be designed around the actual needs of the circuit. 1.1 Power and Ground Plane Requirements The number of power and ground planes depends on the number of power supplies and the complexity of the circuit. For a board with a single power supply, one power plane is usually sufficient. If the design uses multiple voltage rails, the power plane may need to be divided into separate regions. However, these divisions should be planned carefully to avoid interrupting the reference planes of adjacent signal layers. More complex designs may require additional power planes to support power distribution. A continuous PCB ground plane is equally important. It provides a low-impedance return path for signals and helps reduce unwanted electromagnetic radiation. Its number and placement should therefore be considered early in the PCB stackup design process. 1.2 Signal Layer Requirements The number of signal layers is mainly determined by component density and routing requirements. Before finalizing the stackup, engineers can use the routing density report in their EDA software to evaluate whether the available signal layers are sufficient. The types of signals on the board also matter. High-speed signals, sensitive analog signals, and signals with fast switching edges may require more careful routing and isolation. Additional signal layers provide greater routing flexibility, but their reference planes and coupling relationships must also be considered. 1.3 Balancing EMC Performance and Cost The layer count should match the product's actual requirements. Communication equipment, industrial control systems, and high-speed digital products may need additional layers to provide better routing flexibility, continuous reference planes, and more effective power distribution. For cost-sensitive consumer products, a simpler stackup may be sufficient if it can still meet the required electrical and EMC performance. The goal is not to use as many layers as possible, but to find a practical balance between PCB performance, EMC compliance requirements, and manufacturing cost. 2. Arranging Power, Ground, and Signal Layers The relative positions of signal layers, power planes, and ground planes directly affect signal return paths and electromagnetic coupling. A well-planned PCB layout should consider these relationships from the beginning. 2.1 Plane Impedance and Coupling Between Power and Ground Power and ground planes are important parts of the power distribution network (PDN). Their impedance affects how effectively the board supplies current to components, particularly during fast switching events. When a power plane and a ground plane are placed close together, they form a parallel-plate capacitor. Reducing the dielectric spacing increases the capacitance between the planes, which can help lower PDN impedance over certain frequency ranges. However, plane capacitance alone does not determine PDN performance. Decoupling capacitors, parasitic inductance, and plane resonances must also be considered. 2.2 Power Planes and Ground Planes as Signal References Both power and ground planes can serve as reference planes for signal routing. However, a continuous ground plane is generally preferred because it provides a stable reference and a predictable return path. A power plane can also act as a signal reference when it is properly connected to the ground network through suitable decoupling capacitors. Its effectiveness depends on the circuit configuration and frequency range. In most PCB designs, prioritizing a continuous ground plane beneath critical signal layers makes it easier to control return currents and reduce unwanted coupling. 2.3 Key PCB Layout and Stackup Design Principles When arranging the layers, keep the following principles in mind: Place a continuous ground plane beneath component and signal layers whenever possible. Route critical signals close to their reference planes to provide a short and continuous return path. Avoid long, parallel routing between adjacent signal layers to reduce crosstalk. Place power planes close to their corresponding ground planes to improve power distribution. Use a symmetrical stackup where practical to help reduce board warpage during manufacturing. Reference plane continuity deserves particular attention. When a signal trace crosses a gap or split in its reference plane, its return current may have to take a longer path. This increases the return loop area and can lead to greater EMI. (Comparison of return current paths over a continuous ground plane and a split ground plane) (PCB cross-section showing the relationship between a signal layer and its reference ground plane) 3. Common PCB Stackup Examples Different layer counts require different arrangements of signal, power, and ground layers. The following are examples for reference. The final stackup should be adjusted according to the actual routing requirements, power architecture, and EMC targets. 3.1 Four-Layer PCB Stackup A four-layer PCB is commonly used in designs with moderate routing density and relatively straightforward power requirements. One possible arrangement is: In this arrangement, L2 provides a continuous reference plane for signals on the top layer. L3 can be used for power distribution or ground, depending on the circuit requirements. For critical signals, maintaining a continuous reference plane is more important than simply assigning a layer as a power or ground layer. Avoid unnecessary splits in the reference plane beneath important signal traces. 3.2 Six-Layer PCB Stackup A six-layer PCB provides more routing flexibility and allows better separation between signal layers and reference planes. One possible arrangement is: This arrangement provides additional signal routing layers and dedicated power and ground layers. However, the adjacent signal layers L3 and L4 need careful routing to avoid excessive crosstalk. The reference plane for each signal layer should also be checked. The stackup may need to be adjusted to ensure that critical signals have a continuous and suitable reference plane. 3.3 Eight-Layer and Higher-Layer-Count PCBs For eight-layer and higher-layer-count boards, additional ground and power planes can be incorporated to improve signal isolation and power distribution. The extra layers also provide greater flexibility for separating high-speed signals, sensitive analog signals, and other circuit sections. For ten-layer, twelve-layer, or more complex designs, there is no single stackup that fits every application. The arrangement should be determined by signal integrity requirements, power distribution, routing density, and manufacturing considerations. A symmetrical structure is generally preferred where practical, while ensuring that critical signal layers have appropriate reference planes. Conclusion Achieving EMC compliance requires more than simply adding ground or signal layers. The PCB stackup should provide continuous return paths, effective power distribution, and appropriate isolation between different signals. By considering these factors during the PCB layout and stackup design stages, engineers can better control electromagnetic interference and improve overall board performance. In the next article, we'll focus on module division and the layout of special components. Enter the year of your birth and check your Chinese Zodiac. Get Free Layout Quote Join us Wanna be a dedicated PCBWay writer? We definately look forward to having you with us. Submit for Publication Become Our Writer Leave a Comment ( 0 ) Share to: Previous：A practical guide to measuring ESD mats, wrist straps and garments in PCB assembly, with real meter readings and the ANSI/ESD S20.20 limits. Next：No next one Related articles PCB Layout Guidelines for EMC Compliance: Part 1 – PCB Stackup Design Half-Bridge PCB Layout Guidelines for EMI Reduction Switching Power Supply PCB Design Guidelines and Best Practices PCB Ground Plane Design: Routing Across Plane Splits and Signal Return Paths Comments ( 0 ) Log in to post comments. Upload photo You can only upload 5 files in total. Each file cannot exceed 2MB. Supports JPG, JPEG, GIF, PNG, BMP 0 / 10000 It looks like you have not written anything. Please add a comment and try again. You can upload up to 5 images! Image size should not exceed 2MB! File format not supported! Post Comment Write for PCBWay Categories Select a Category Engineering Technical News PCB Layout Software Activities Help Center PCB Basic Information PCB Manufacturing Information PCB Design & Layout Flexible PCB Rigid-Flex PCB HDI PCB PCB Assembly Technology 3D Printing CNC Machining Sheet Metal Bending Countersink & Counterbore Hardware insertion Tapping Welding Sheet Cutting Injection Molding PCB Design Tutorial PCBWay Store Table of Contents 1. Determining the Number of PCB Layers 2. Arranging Power, Ground, and Signal Layers 3. Common PCB Stackup Examples Conclusion HOT TAG PCB Printed Circuit Board PCB design PCB Board PCB layout Circuit Board Printed Circuit Boards PCB Design Tutorial PCB industry pcb manufacturing KiCad pcbway IF YOU MISSED IT 1 PCB Layout Design Process from Schematic to Manufacturing 2 PCB Layout Guidelines for EMC Compliance: Part 1 – PCB Stackup Design 3 MOSFET Pin Layout Explained: What Is the Fourth Pin in a TO-247-4 Package? 4 Half-Bridge PCB Layout Guidelines for EMI Reduction 5 USB-C 5A Explained: How Type-C Pins Handle High Current 6 PCB Thermal Relief vs. Solid Connection: Why Use Thermal Relief Pads? 7 PCB Teardrops: Are They Necessary for PCB Vias? 8 PCB Routing and the Glass Weave Effect in High-Speed Designs 9 3 Common PCB Assembly Defects and How to Prevent Them The PCB Way that recognize the talent and effort of the best ELECTRONIC designers in the World. © COPYRIGHT 2019 About us Contact us Follow us on Share to Facebook Share to Twitter Share to Reddit Share to Linkedin Back to top",
+  "published_at": "2026-12-10T00:00:00+00:00",
+  "requested_url": "https://www.pcbway.com/blog/PCB_Design_Layout/PCB_Layout_Guidelines_for_EMC_Compliance_Part_1_PCB_Stackup_Design_f8ffb38a.html",
+  "schema_version": 2,
+  "sections": [
+    {
+      "hash": "8258377e431047f3944d03a09f7e513791677592",
+      "heading": "PCB Layout Guidelines for EMC Compliance: Part 1 – PCB Stackup Design",
+      "level": "h1",
+      "text": "PCB Layout Guidelines for EMC Compliance: Part 1 – PCB Stackup Design by: Mila Dec 10,2026 <dynamic-value> <dynamic-value> Posted in PCB Design & Layout EMC Compliance PCB Layout PCB stackup PCB ground plane PCB EMC design A proper PCB stackup is essential for achieving EMC compliance. The arrangement of signal layers, power planes, and ground planes affects signal return paths, power distribution, and electromagnetic interference (EMI). In PCB EMC design , selecting the right number of layers and arranging them properly can help reduce unwanted coupling and improve overall board performance. This guide explains the key considerations for PCB stackup design, along with common examples for four-layer, six-layer, and higher-layer-count boards. 1. Determining the Number of PCB Layers The required number of PCB layers depends on several factors, including power requirements, signal routing density, EMC targets, and manufacturing cost. Adding more layers does not automatically improve EMC performance. The stackup should be designed around the actual needs of the circuit. 1.1 Power and Ground Plane Requirements The number of power and ground planes depends on the number of power supplie..."
+    },
+    {
+      "hash": "0c2dbf38358fd2972578b4d1764ff6266ec4d993",
+      "heading": "1. Determining the Number of PCB Layers",
+      "level": "h2",
+      "text": "1. Determining the Number of PCB Layers The required number of PCB layers depends on several factors, including power requirements, signal routing density, EMC targets, and manufacturing cost. Adding more layers does not automatically improve EMC performance. The stackup should be designed around the actual needs of the circuit."
+    },
+    {
+      "hash": "3b39afcda3ec0becc29c8197787b7e8810a0d3c4",
+      "heading": "1.1 Power and Ground Plane Requirements",
+      "level": "h3",
+      "text": "1.1 Power and Ground Plane Requirements The number of power and ground planes depends on the number of power supplies and the complexity of the circuit. For a board with a single power supply, one power plane is usually sufficient. If the design uses multiple voltage rails, the power plane may need to be divided into separate regions. However, these divisions should be planned carefully to avoid interrupting the reference planes of adjacent signal layers. More complex designs may require additional power planes to support power distribution. A continuous PCB ground plane is equally important. It provides a low-impedance return path for signals and helps reduce unwanted electromagnetic radiation. Its number and placement should therefore be considered early in the PCB stackup design process."
+    },
+    {
+      "hash": "c4107b5cf12fc1405fa5a3bea0fb548844a9f311",
+      "heading": "1.2 Signal Layer Requirements",
+      "level": "h3",
+      "text": "1.2 Signal Layer Requirements The number of signal layers is mainly determined by component density and routing requirements. Before finalizing the stackup, engineers can use the routing density report in their EDA software to evaluate whether the available signal layers are sufficient. The types of signals on the board also matter. High-speed signals, sensitive analog signals, and signals with fast switching edges may require more careful routing and isolation. Additional signal layers provide greater routing flexibility, but their reference planes and coupling relationships must also be considered."
+    },
+    {
+      "hash": "6135bb4f352e1a3861f952756a2b354343c88e72",
+      "heading": "1.3 Balancing EMC Performance and Cost",
+      "level": "h3",
+      "text": "1.3 Balancing EMC Performance and Cost The layer count should match the product's actual requirements. Communication equipment, industrial control systems, and high-speed digital products may need additional layers to provide better routing flexibility, continuous reference planes, and more effective power distribution. For cost-sensitive consumer products, a simpler stackup may be sufficient if it can still meet the required electrical and EMC performance. The goal is not to use as many layers as possible, but to find a practical balance between PCB performance, EMC compliance requirements, and manufacturing cost."
+    },
+    {
+      "hash": "c19b1de146e98d2c74821994466f3a370512d211",
+      "heading": "2. Arranging Power, Ground, and Signal Layers",
+      "level": "h2",
+      "text": "2. Arranging Power, Ground, and Signal Layers The relative positions of signal layers, power planes, and ground planes directly affect signal return paths and electromagnetic coupling. A well-planned PCB layout should consider these relationships from the beginning."
+    },
+    {
+      "hash": "73fb5c34c07e5eeb257830017de801ab0fc93867",
+      "heading": "2.1 Plane Impedance and Coupling Between Power and Ground",
+      "level": "h3",
+      "text": "2.1 Plane Impedance and Coupling Between Power and Ground Power and ground planes are important parts of the power distribution network (PDN). Their impedance affects how effectively the board supplies current to components, particularly during fast switching events. When a power plane and a ground plane are placed close together, they form a parallel-plate capacitor. Reducing the dielectric spacing increases the capacitance between the planes, which can help lower PDN impedance over certain frequency ranges. However, plane capacitance alone does not determine PDN performance. Decoupling capacitors, parasitic inductance, and plane resonances must also be considered."
+    },
+    {
+      "hash": "2b61007de53bd9c9a007e2038f90233513b4d929",
+      "heading": "2.2 Power Planes and Ground Planes as Signal References",
+      "level": "h3",
+      "text": "2.2 Power Planes and Ground Planes as Signal References Both power and ground planes can serve as reference planes for signal routing. However, a continuous ground plane is generally preferred because it provides a stable reference and a predictable return path. A power plane can also act as a signal reference when it is properly connected to the ground network through suitable decoupling capacitors. Its effectiveness depends on the circuit configuration and frequency range. In most PCB designs, prioritizing a continuous ground plane beneath critical signal layers makes it easier to control return currents and reduce unwanted coupling."
+    },
+    {
+      "hash": "d3579926b04907feef190222b46f80d45fad3723",
+      "heading": "2.3 Key PCB Layout and Stackup Design Principles",
+      "level": "h3",
+      "text": "2.3 Key PCB Layout and Stackup Design Principles When arranging the layers, keep the following principles in mind: Place a continuous ground plane beneath component and signal layers whenever possible. Route critical signals close to their reference planes to provide a short and continuous return path. Avoid long, parallel routing between adjacent signal layers to reduce crosstalk. Place power planes close to their corresponding ground planes to improve power distribution. Use a symmetrical stackup where practical to help reduce board warpage during manufacturing. Reference plane continuity deserves particular attention. When a signal trace crosses a gap or split in its reference plane, its return current may have to take a longer path. This increases the return loop area and can lead to greater EMI. (Comparison of return current paths over a continuous ground plane and a split ground plane) (PCB cross-section showing the relationship between a signal layer and its reference ground plane)"
+    },
+    {
+      "hash": "6a23bb4897f4a417a7b9aef9abb2c38a4ced8d17",
+      "heading": "3. Common PCB Stackup Examples",
+      "level": "h2",
+      "text": "3. Common PCB Stackup Examples Different layer counts require different arrangements of signal, power, and ground layers. The following are examples for reference. The final stackup should be adjusted according to the actual routing requirements, power architecture, and EMC targets."
+    },
+    {
+      "hash": "6e44e0fa9fdbde8289ac15df9083a130996a3df0",
+      "heading": "3.1 Four-Layer PCB Stackup",
+      "level": "h3",
+      "text": "3.1 Four-Layer PCB Stackup A four-layer PCB is commonly used in designs with moderate routing density and relatively straightforward power requirements. One possible arrangement is: In this arrangement, L2 provides a continuous reference plane for signals on the top layer. L3 can be used for power distribution or ground, depending on the circuit requirements. For critical signals, maintaining a continuous reference plane is more important than simply assigning a layer as a power or ground layer. Avoid unnecessary splits in the reference plane beneath important signal traces."
+    },
+    {
+      "hash": "94f32319e723e67fa975d896d0de8f8e7eeccd3b",
+      "heading": "3.2 Six-Layer PCB Stackup",
+      "level": "h3",
+      "text": "3.2 Six-Layer PCB Stackup A six-layer PCB provides more routing flexibility and allows better separation between signal layers and reference planes. One possible arrangement is: This arrangement provides additional signal routing layers and dedicated power and ground layers. However, the adjacent signal layers L3 and L4 need careful routing to avoid excessive crosstalk. The reference plane for each signal layer should also be checked. The stackup may need to be adjusted to ensure that critical signals have a continuous and suitable reference plane."
+    },
+    {
+      "hash": "598665382347d96b42fe6056d61da957271d6d25",
+      "heading": "3.3 Eight-Layer and Higher-Layer-Count PCBs",
+      "level": "h3",
+      "text": "3.3 Eight-Layer and Higher-Layer-Count PCBs For eight-layer and higher-layer-count boards, additional ground and power planes can be incorporated to improve signal isolation and power distribution. The extra layers also provide greater flexibility for separating high-speed signals, sensitive analog signals, and other circuit sections. For ten-layer, twelve-layer, or more complex designs, there is no single stackup that fits every application. The arrangement should be determined by signal integrity requirements, power distribution, routing density, and manufacturing considerations. A symmetrical structure is generally preferred where practical, while ensuring that critical signal layers have appropriate reference planes."
+    },
+    {
+      "hash": "b72eaf722a11b10f4d363117d621012d5db3765a",
+      "heading": "Conclusion",
+      "level": "h2",
+      "text": "Conclusion Achieving EMC compliance requires more than simply adding ground or signal layers. The PCB stackup should provide continuous return paths, effective power distribution, and appropriate isolation between different signals. By considering these factors during the PCB layout and stackup design stages, engineers can better control electromagnetic interference and improve overall board performance. In the next article, we'll focus on module division and the layout of special components."
+    },
+    {
+      "hash": "caeed6ffedade5a352687f558841b37657e43d36",
+      "heading": "Related articles",
+      "level": "h3",
+      "text": "Related articles PCB Layout Guidelines for EMC Compliance: Part 1 – PCB Stackup Design Half-Bridge PCB Layout Guidelines for EMI Reduction Switching Power Supply PCB Design Guidelines and Best Practices PCB Ground Plane Design: Routing Across Plane Splits and Signal Return Paths"
+    }
+  ],
+  "sitemap_lastmod": "",
+  "status": 200,
+  "structure_hash": "7ad46591478da17095a7d4f7daf8de7fdba6a81a",
+  "text_excerpt": "PCBWay Community Search title or content Search PCBWay PCB Instant Quote CNC | 3D Printing Login Sign Up More Notifications No notifications. My Profile My projects My Likes My Deals My Goods for Bazaar Settings Sign Out Projects Categories DIY Electronics Arduino Hardware Audio Computers & USB Breakout Board Projects Home Automation LED Displays & Matrices IoT Robotics View all categories By Source Files Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Tad Boy Color SummerCart64 - a fully open source N64 flashcart kv4p HT v1.7b Arduino RC engine sound & light controller with inertia simulation for ESP32 QuinLED-Dig-Uno Bike Fingerprint - PCB Solar Powered WiFi Weather Station V2.0 RIP-Felix PS3 Tantalizer Frog Boy Color View all source files projects Featured Projects Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Featured Source Files Video View all projects Questions Sponsorships PCBWay Future Innovators Program Feedback Blog Store PCB Design Contest - 9th Project Design Contest - 2026 KiCad PCB Design...",
+  "text_hash": "f6f1434fb1c82acf77ccc16497e0c4964f0dfab6",
+  "title": "PCB Layout Guidelines for EMC Compliance: Part 1 – PCB Stackup Design - PCB Design & Layout - PCBway",
+  "url": "https://www.pcbway.com/blog/PCB_Design_Layout/PCB_Layout_Guidelines_for_EMC_Compliance_Part_1_PCB_Stackup_Design_f8ffb38a.html"
+}
