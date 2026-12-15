@@ -121,9 +121,9 @@
     ],
     "Fictiv": [
       "https://www.fictiv.com/resources",
-      "https://www.fictiv.com/",
       "https://www.fictiv.com/capabilities",
       "https://www.fictiv.com/articles",
+      "https://www.fictiv.com/articles/cte-coefficient-of-thermal-expansion",
       "https://www.fictiv.com/newsroom",
       "https://www.fictiv.com/articles/misumi-americas-announces-executive-appointments",
       "https://www.fictiv.com/specifications/injection-molding",
@@ -236,8 +236,7 @@
       "https://www.fictiv.com/articles/scaling-cnc-machining-to-casting-transition-guide/thank-you",
       "https://www.fictiv.com/articles/best-practices-for-fixing-solidworks-import-errors",
       "https://www.fictiv.com/articles/scaling-cnc-machining-to-casting-transition-guide",
-      "https://www.fictiv.com/articles/semiconductor-equipment-manufacturing",
-      "https://www.fictiv.com/articles/prototyping-cost-process-pricing"
+      "https://www.fictiv.com/articles/semiconductor-equipment-manufacturing"
     ],
     "Hubs": [
       "https://www.hubs.com/cnc-machining",
@@ -485,9 +484,9 @@
       "https://www.pcbway.com/blog/News/PCBWay_Plug_In_for_KiCad_3ea6219c.html",
       "https://www.pcbway.com/blog/Tapping/Threaded_Holes_in_CNC_Machining_Thread_Types_Depth_and_Design_Tips_4496b79a.html",
       "https://www.pcbway.com/blog/CNC_Machining/Electrical_Discharge_Machining_EDM_Process_Types_Technical_Guide_3f35da5a.html",
+      "https://www.pcbway.com/blog/PCB_Design_Layout/PCB_Layout_Guidelines_for_EMC_Compliance_Part_3_Filter_Circuit_Design_224e6fe0.html",
       "https://www.pcbway.com/blog/Engineering_Technical/How_to_Verify_ESD_Grounding_at_a_PCB_Assembly_Workbench_1105c5b7.html",
       "https://www.pcbway.com/blog/PCBWay_Store/PCBWay_Store_NewArrival_Product_Fiber_Cleaner_FC_01_e032492c.html",
-      "https://www.pcbway.com/blog/PCB_Design_Layout/PCB_Layout_Guidelines_for_EMC_Compliance_Part_2_Component_Placement_and_Funct_4b4f52e5.html",
       "https://www.pcbway.com/blog/Welding/Welded_Sheet_Metal_Parts_Design_Guidelines_a79851e3.html",
       "https://www.pcbway.com/blog/Tapping/Tapped_Parts_Design_Guidelines_23598863.html",
       "https://www.pcbway.com/blog/Sheet-Cutting/Sheet_Cutting_Design_Guidelines_b0e8981b.html",
@@ -504,14 +503,18 @@
       "https://www.pcbway.com/blog?tag=Kicad",
       "https://www.pcbway.com/blog?tag=PCB+design",
       "https://www.pcbway.com/blog/News/Impact_of_the_New_U_S_Tariff_Policy_on_Customs_Clearance_51dff4fd.html",
+      "https://www.pcbway.com/blog?tag=Filter+Circuit",
+      "https://www.pcbway.com/blog?tag=PCB+Layout",
+      "https://www.pcbway.com/blog?tag=EMC+Compliance",
+      "https://www.pcbway.com/blog?tag=Filter+Circuit+Design",
+      "https://www.pcbway.com/blog?tag=Decoupling+Capacitor",
       "https://www.pcbway.com/blog/Engineering_Technical",
       "https://www.pcbway.com/blog?tag=ESD+Protection",
       "https://www.pcbway.com/blog?tag=PCB+Assembly",
       "https://www.pcbway.com/blog?tag=ESD+Workbench",
       "https://www.pcbway.com/blog?tag=Electronics+Manufacturing",
       "https://www.pcbway.com/blog/PCBWay_Store",
-      "https://www.pcbway.com/blog?tag=PCB+Layout",
-      "https://www.pcbway.com/blog?tag=EMC+Compliance",
+      "https://www.pcbway.com/blog/PCB_Design_Layout/PCB_Layout_Guidelines_for_EMC_Compliance_Part_2_Component_Placement_and_Funct_4b4f52e5.html",
       "https://www.pcbway.com/blog?tag=PCB+EMC+Design",
       "https://www.pcbway.com/blog?tag=PCB+Component+Placement",
       "https://www.pcbway.com/blog/PCB_Design_Layout/PCB_Layout_Guidelines_for_EMC_Compliance_Part_1_PCB_Stackup_Design_f8ffb38a.html",
@@ -571,11 +574,6 @@
       "https://www.pcbway.com/blog?tag=differential+pair",
       "https://www.pcbway.com/blog?tag=differential+pair+length+matching",
       "https://www.pcbway.com/blog?tag=pcb+trace+length+matching",
-      "https://www.pcbway.com/blog/PCB_Design_Layout/LED_Sizes_and_Package_Dimensions_for_PCB_Design_a2d19324.html",
-      "https://www.pcbway.com/blog?tag=LED+sizes",
-      "https://www.pcbway.com/blog?tag=SMD+LED+sizes",
-      "https://www.pcbway.com/blog?tag=LED+package+sizes",
-      "https://www.pcbway.com/blog?tag=LED+size+chart",
       "https://www.pcbway.com/blog/Activities/Submit_for_Publication___Now_I_Write_Articles_in_PCBWay.html",
       "https://www.pcbway.com/blog/help_center/How_to_Use_Payoneer_to_Pay_for_Orders_a72bb66b.html",
       "https://www.pcbway.com/blog/News/PCBWay_Plug_In_for_OpenSCAD_b39038d5.html",
@@ -599,7 +597,8 @@
       "https://www.pcbway.com/capabilities.html",
       "https://www.pcbway.com/advanced-pcb-capabilities.html",
       "https://www.pcbway.com/pcb-service.html",
-      "https://www.pcbway.com/pcb_prototype/PCB_assembly_Capabilities.html"
+      "https://www.pcbway.com/pcb_prototype/PCB_assembly_Capabilities.html",
+      "https://www.pcbway.com/assembly-capabilities.html"
     ],
     "Protolabs": [
       "https://www.protolabs.com/services/cnc-machining",
@@ -608,12 +607,13 @@
       "https://www.protolabs.com/services/3d-printing",
       "https://www.protolabs.com/services/injection-molding",
       "https://www.protolabs.com/resources",
+      "https://www.protolabs.com/resources/blog/delrin-offers-strong-versatile-plastic-alternative-to-metal",
+      "https://www.protolabs.com/resources/events-trade-shows",
       "https://www.protolabs.com/resources/blog/materials-that-command-the-robotics-industry",
       "https://www.protolabs.com/resources/design-tips/resin-3d-printing",
       "https://www.protolabs.com/resources/release-notes",
       "https://www.protolabs.com/resources/design-tips/fine-tuning-tolerances-for-cnc-machined-parts",
       "https://www.protolabs.com/resources/blog/what-is-brittleness-brittle-vs-ductile-materials-explained",
-      "https://www.protolabs.com/resources/events-trade-shows",
       "https://www.protolabs.com/resources/partnerships/rc-aviation",
       "https://www.protolabs.com/resources/design-for-moldability-toolkit",
       "https://www.protolabs.com/resources/partnerships",
@@ -720,8 +720,7 @@
       "https://www.protolabs.com/resources/guides-and-trend-reports/developing-a-product-strategy-around-industry-4-0",
       "https://www.protolabs.com/resources/guides-and-trend-reports/metal-3d-printing-materials-guide",
       "https://www.protolabs.com/resources/guides-and-trend-reports/3d-printing-for-end-use-production",
-      "https://www.protolabs.com/resources/blog/3d-printing-vs-casting-for-metal-parts",
-      "https://www.protolabs.com/resources/blog/onshoring-supply-chains-help-relieve-supply-pains"
+      "https://www.protolabs.com/resources/blog/3d-printing-vs-casting-for-metal-parts"
     ],
     "SyBridge": [
       "https://sybridge.com/resources",
@@ -956,15 +955,8 @@
       "https://quote.emachineshop.com/emachineshop/widget/upload"
     ]
   },
-  "last_run_at": "2026-12-14T16:06:42+00:00",
+  "last_run_at": "2026-12-15T20:34:30+00:00",
   "runs": [
-    {
-      "errors": 85,
-      "events": 161,
-      "finished_at": "2026-10-15T06:06:44+00:00",
-      "mode": "daily",
-      "run_id": "20261015T055157Z"
-    },
     {
       "errors": 95,
       "events": 242,
@@ -1377,6 +1369,13 @@
       "finished_at": "2026-12-14T16:06:42+00:00",
       "mode": "daily",
       "run_id": "20261214T154605Z"
+    },
+    {
+      "errors": 24,
+      "events": 231,
+      "finished_at": "2026-12-15T20:34:30+00:00",
+      "mode": "daily",
+      "run_id": "20261215T201641Z"
     }
   ],
   "schema_version": 2
