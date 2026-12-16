@@ -121,8 +121,14 @@
     ],
     "Fictiv": [
       "https://www.fictiv.com/resources",
+      "https://www.fictiv.com/",
       "https://www.fictiv.com/capabilities",
       "https://www.fictiv.com/articles",
+      "https://www.fictiv.com/articles/misumi-americas-partners-with-maglev-aero",
+      "https://www.fictiv.com/capabilities/3d-printing-services/stereolithography",
+      "https://www.fictiv.com/specifications/3d-printing",
+      "https://www.fictiv.com/articles/chinese-new-year-manufacturing-impact",
+      "https://www.fictiv.com/articles/steel-grades-surface-finishing",
       "https://www.fictiv.com/articles/cte-coefficient-of-thermal-expansion",
       "https://www.fictiv.com/newsroom",
       "https://www.fictiv.com/articles/misumi-americas-announces-executive-appointments",
@@ -149,7 +155,6 @@
       "https://www.fictiv.com/articles/thin-metal-parts",
       "https://www.fictiv.com/articles/food-beverage-equipment-manufacturing",
       "https://www.fictiv.com/articles/ai-data-center-infrastructure-design",
-      "https://www.fictiv.com/podcasts/mfg-tmw-podcast-spotlight-vinny-licata-misumi-americas-manufacturing-tomorrow",
       "https://www.fictiv.com/articles/heat-treatment-guide-steel-and-aluminum",
       "https://www.fictiv.com/articles/smart-manufacturing",
       "https://www.fictiv.com/articles/misumi-launches-imprint-foundation",
@@ -232,11 +237,7 @@
       "https://www.fictiv.com/articles/3-axis-cnc-machining-guide",
       "https://www.fictiv.com/articles/ai-powered-digital-manufacturing-platforms-for-engineers",
       "https://www.fictiv.com/articles/cnc-vs-die-casting-qualification-scorecard",
-      "https://www.fictiv.com/articles/types-of-springs-and-their-applications-an-overview",
-      "https://www.fictiv.com/articles/scaling-cnc-machining-to-casting-transition-guide/thank-you",
-      "https://www.fictiv.com/articles/best-practices-for-fixing-solidworks-import-errors",
-      "https://www.fictiv.com/articles/scaling-cnc-machining-to-casting-transition-guide",
-      "https://www.fictiv.com/articles/semiconductor-equipment-manufacturing"
+      "https://www.fictiv.com/articles/types-of-springs-and-their-applications-an-overview"
     ],
     "Hubs": [
       "https://www.hubs.com/cnc-machining",
@@ -955,15 +956,8 @@
       "https://quote.emachineshop.com/emachineshop/widget/upload"
     ]
   },
-  "last_run_at": "2026-12-15T20:34:30+00:00",
+  "last_run_at": "2026-12-16T12:36:20+00:00",
   "runs": [
-    {
-      "errors": 95,
-      "events": 242,
-      "finished_at": "2026-10-16T06:02:09+00:00",
-      "mode": "daily",
-      "run_id": "20261016T054825Z"
-    },
     {
       "errors": 103,
       "events": 129,
@@ -1376,6 +1370,13 @@
       "finished_at": "2026-12-15T20:34:30+00:00",
       "mode": "daily",
       "run_id": "20261215T201641Z"
+    },
+    {
+      "errors": 23,
+      "events": 214,
+      "finished_at": "2026-12-16T12:36:20+00:00",
+      "mode": "daily",
+      "run_id": "20261216T121954Z"
     }
   ],
   "schema_version": 2
