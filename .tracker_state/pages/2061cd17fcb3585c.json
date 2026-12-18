@@ -1,0 +1,193 @@
+{
+  "canonical": "https://www.hubs.com/knowledge-base/glass-transition-temperature",
+  "category": "content",
+  "competitor": "Hubs",
+  "ctas": [
+    {
+      "href": "https://www.hubs.com/manufacture?technology=cnc-machining&_gl=1%2An4yhkk%2A_up%2AMQ..%2A_gs%2AMQ..&gbraid=0AAAAACYUT3oRWf3GQl1LSrytmzoPHjJWE",
+      "text": "get a quote"
+    }
+  ],
+  "discovered_via": "sitemap",
+  "fetched_at": "2026-12-18T06:30:35+00:00",
+  "final_url": "https://www.hubs.com/knowledge-base/glass-transition-temperature",
+  "first_seen_at": "2026-12-18T06:30:35+00:00",
+  "h1": "",
+  "headings": [
+    {
+      "level": "h2",
+      "text": "What is the glass transition temperature?"
+    },
+    {
+      "level": "h2",
+      "text": "The relationship between stiffness and temperature"
+    },
+    {
+      "level": "h2",
+      "text": "Why Tg matters in manufacturing"
+    },
+    {
+      "level": "h2",
+      "text": "Factors that influence the Tg of a polymer"
+    },
+    {
+      "level": "h2",
+      "text": "Measuring Tg: Common laboratory methods"
+    },
+    {
+      "level": "h2",
+      "text": "Tg values for common engineering plastics"
+    },
+    {
+      "level": "h2",
+      "text": "Frequently asked questions"
+    },
+    {
+      "level": "h3",
+      "text": "What is the glass transition temperature (Tg) of a polymer?"
+    },
+    {
+      "level": "h3",
+      "text": "What happens when a polymer exceeds its glass transition temperature?"
+    },
+    {
+      "level": "h3",
+      "text": "What is the difference between glass transition temperature (Tg) and melting temperature (Tm)?"
+    },
+    {
+      "level": "h3",
+      "text": "Can a plastic component be used above its glass transition temperature?"
+    },
+    {
+      "level": "h3",
+      "text": "How does glass transition temperature affect 3D printing?"
+    },
+    {
+      "level": "h3",
+      "text": "What factors affect the glass transition temperature of polymers?"
+    },
+    {
+      "level": "h3",
+      "text": "How is glass transition temperature measured?"
+    },
+    {
+      "level": "h3",
+      "text": "Is glass transition temperature the same as maximum operating temperature?"
+    }
+  ],
+  "images": [
+    {
+      "alt": "The relationship between stiffness and temperature",
+      "src": "/images/trans.gif"
+    },
+    {
+      "alt": "CNC machining, 3D printing and sheet metal fabrication parts",
+      "src": "/images/trans.gif"
+    }
+  ],
+  "meta_description": "Read our guide on the glass transition temperatures of polymers. Choose the right material by considering thermal stability. Ask our team for advice.",
+  "modified_at": "",
+  "monitored_text": "Selecting a material without considering its glass transition temperature can lead to mechanical failure, particularly in load-bearing applications exposed to fluctuating temperatures. As a polymer approaches and exceeds Tg, its molecular chains gain mobility. This results in a sharp reduction in stiffness and a noticeable increase in the coefficient of thermal expansion (CTE), which can significantly affect dimensional stability and performance. What is the glass transition temperature? At a molecular level, the glass transition temperature marks the threshold where polymer chains gain mobility. Below the glass transition temperature, molecular chains are 'locked' in a rigid, disordered state with insufficient thermal energy for movement, resulting in a stiff and brittle material. Once the material exceeds the glass transition temperature, the chains absorb enough energy to overcome intermolecular forces and begin sliding past one another. This molecular shift causes the polymer to lose its structural stiffness and transition into a flexible, 'rubbery' state. For engineers, this change is vital as the material can no longer support the same mechanical loads once the chains are free to move. The relationship between stiffness and temperature The graph below illustrates how Young's modulus collapses as a polymer reaches its glass transition temperature. This 'cliff' effect marks the point where the material transitions from a rigid, glassy state to a flexible, 'rubbery' plateau. For engineers, this visualization defines the practical thermal limit for load-bearing applications, as structural integrity vanishes once the molecular chains begin to slide. Why Tg matters in manufacturing The glass transition temperature is a fundamental constraint across different manufacturing disciplines. In 3D printing , the glass transition temperature dictates a material's thermal stability. For instance, PLA begins to soften and warp at just 60°C, whereas ABS remains structurally sound at the same temperature. For injection molding, this temperature defines the 'ejection temperature', the critical point where a part has gained enough stiffness to be pushed out of the mold without deforming. Finally, in the end-use environment, operating too close to the glass transition temperature leads to creep, where molecular chains slowly slide under load, causing permanent deformation over time. Factors that influence the Tg of a polymer Several internal and external factors can shift the glass transition temperature of a material. The chemical structure is a major driver. Materials with rigid backbones like polycarbonate need more heat to move. This results in a higher glass transition temperature. Similarly, molecular weight plays a role, as longer chains lead to more entanglement, making it harder for the segments to slide. Conversely, certain factors can lower the threshold. Plasticizers act as 'molecular lubricants' that increase the space between chains, making materials like flexible pvc possible. Additionally, environmental factors like moisture are critical for engineers to monitor. In materials like nylon, absorbed water acts as a plasticizer. This significantly lowers the glass transition temperature. As a result, the part may lose its stiffness in humid conditions. Measuring Tg: Common laboratory methods Engineers use two industry standards (DSC and DMA) to find the glass transition temperature. Both methods track how a polymer reacts to heat but measure different properties. DSC (Differential Scanning Calorimetry) is the most common method for raw material data. It measures heat flow to detect the moment a polymer begins to absorb more energy. This change marks the glass transition temperature. It is a fast way to identify basic thermal properties. Dynamic Mechanical Analysis (DMA) is the most accurate for engineering. It measures changes in stiffness by applying a small force to the material while heating it. This shows exactly when a part loses its structural integrity. It provides the most practical data for load-bearing components. Tg values for common engineering plastics Choosing the right polymer requires balancing mechanical requirements with thermal limits. The table below provides a reference for the glass transition temperature of common engineering plastics. Use these values to determine the stable operating range for your components and to avoid issues like creep or sudden loss of stiffness. Material Type Glass Transition Temperature (approx.) PLA Amorphous 60°C (140°F) Nylon 6 (Dry) Semi-crystalline 50°C (122°F) Nylon 6 (Conditioned) Semi-crystalline 0°C (32°F) ABS Amorphous 105°C (221°F) Polycarbonate (PC) Amorphous 145°C (293°F) PETG Amorphous 80°C (176°F) PEEK Semi-crystalline 143°C (289°F) Understanding thermal stability is the first step toward a successful part. Upload your CAD file to our platform to receive instant design-for-manufacturing feedback and a quote for your project. Upload your file and get a quote . Subscribe Get the latest manufacturing news delivered to your mailbox. Sign up for our newsletter Sign me up Please enter a valid email address. Leave this field empty Thanks! You're now subscribed to our newsletter. Frequently asked questions What is the glass transition temperature (Tg) of a polymer? The glass transition temperature (Tg) is the temperature range over which the amorphous regions of a polymer transition from a rigid, glassy state to a more flexible, rubbery state. This transition affects the material's stiffness, dimensional stability and mechanical performance. What happens when a polymer exceeds its glass transition temperature? Above Tg, polymer chains gain mobility, causing a reduction in stiffness and an increase in thermal expansion. Under mechanical loads, the material may become more susceptible to creep and deformation. What is the difference between glass transition temperature (Tg) and melting temperature (Tm)? Glass transition temperature describes the softening of amorphous regions within a polymer, while melting temperature marks the transition of crystalline regions into a molten state. A polymer does not necessarily melt when it exceeds its Tg. Can a plastic component be used above its glass transition temperature? Yes, but its suitability depends on the polymer structure, mechanical loads, operating conditions and dimensional requirements. For load-bearing applications, engineers should evaluate the material's mechanical properties at the expected operating temperature rather than relying solely on Tg. How does glass transition temperature affect 3D printing? Tg influences the thermal stability and dimensional accuracy of 3D-printed parts. For example, PLA can begin to soften at around 60°C, while ABS generally retains its stiffness better at the same temperature, making it more suitable for applications exposed to elevated temperatures. What factors affect the glass transition temperature of polymers? The glass transition temperature is influenced by chemical structure, molecular weight, chain flexibility, plasticizers and moisture absorption. For example, absorbed moisture can lower the Tg of nylon and reduce its stiffness. How is glass transition temperature measured? The two common methods are differential scanning calorimetry (DSC), which measures changes in heat flow, and dynamic mechanical analysis (DMA), which measures changes in mechanical properties as temperature increases. Is glass transition temperature the same as maximum operating temperature? No. Tg is an important indicator of thermal performance, but the maximum operating temperature also depends on mechanical loads, creep resistance, exposure duration and the specific material grade.",
+  "published_at": "",
+  "requested_url": "https://www.hubs.com/knowledge-base/glass-transition-temperature",
+  "schema_version": 2,
+  "sections": [
+    {
+      "hash": "ed210efa06912e37399bfa13ae6a728e65174c5e",
+      "heading": "What is the glass transition temperature?",
+      "level": "h2",
+      "text": "What is the glass transition temperature? At a molecular level, the glass transition temperature marks the threshold where polymer chains gain mobility. Below the glass transition temperature, molecular chains are 'locked' in a rigid, disordered state with insufficient thermal energy for movement, resulting in a stiff and brittle material. Once the material exceeds the glass transition temperature, the chains absorb enough energy to overcome intermolecular forces and begin sliding past one another. This molecular shift causes the polymer to lose its structural stiffness and transition into a flexible, 'rubbery' state. For engineers, this change is vital as the material can no longer support the same mechanical loads once the chains are free to move."
+    },
+    {
+      "hash": "ef1bc5d72317eae6a8a1aef2c68ef574d9635178",
+      "heading": "The relationship between stiffness and temperature",
+      "level": "h2",
+      "text": "The relationship between stiffness and temperature The graph below illustrates how Young's modulus collapses as a polymer reaches its glass transition temperature. This 'cliff' effect marks the point where the material transitions from a rigid, glassy state to a flexible, 'rubbery' plateau. For engineers, this visualization defines the practical thermal limit for load-bearing applications, as structural integrity vanishes once the molecular chains begin to slide."
+    },
+    {
+      "hash": "85e5135277c417ea4dbf4b3059133712036597e2",
+      "heading": "Why Tg matters in manufacturing",
+      "level": "h2",
+      "text": "Why Tg matters in manufacturing The glass transition temperature is a fundamental constraint across different manufacturing disciplines. In 3D printing , the glass transition temperature dictates a material's thermal stability. For instance, PLA begins to soften and warp at just 60°C, whereas ABS remains structurally sound at the same temperature. For injection molding, this temperature defines the 'ejection temperature', the critical point where a part has gained enough stiffness to be pushed out of the mold without deforming. Finally, in the end-use environment, operating too close to the glass transition temperature leads to creep, where molecular chains slowly slide under load, causing permanent deformation over time."
+    },
+    {
+      "hash": "7e4150f7450c0166c1a8e12021bb9252749d972a",
+      "heading": "Factors that influence the Tg of a polymer",
+      "level": "h2",
+      "text": "Factors that influence the Tg of a polymer Several internal and external factors can shift the glass transition temperature of a material. The chemical structure is a major driver. Materials with rigid backbones like polycarbonate need more heat to move. This results in a higher glass transition temperature. Similarly, molecular weight plays a role, as longer chains lead to more entanglement, making it harder for the segments to slide. Conversely, certain factors can lower the threshold. Plasticizers act as 'molecular lubricants' that increase the space between chains, making materials like flexible pvc possible. Additionally, environmental factors like moisture are critical for engineers to monitor. In materials like nylon, absorbed water acts as a plasticizer. This significantly lowers the glass transition temperature. As a result, the part may lose its stiffness in humid conditions."
+    },
+    {
+      "hash": "1461fc2f4566f16adda860c0dc5527a4e28cc56a",
+      "heading": "Measuring Tg: Common laboratory methods",
+      "level": "h2",
+      "text": "Measuring Tg: Common laboratory methods Engineers use two industry standards (DSC and DMA) to find the glass transition temperature. Both methods track how a polymer reacts to heat but measure different properties. DSC (Differential Scanning Calorimetry) is the most common method for raw material data. It measures heat flow to detect the moment a polymer begins to absorb more energy. This change marks the glass transition temperature. It is a fast way to identify basic thermal properties. Dynamic Mechanical Analysis (DMA) is the most accurate for engineering. It measures changes in stiffness by applying a small force to the material while heating it. This shows exactly when a part loses its structural integrity. It provides the most practical data for load-bearing components."
+    },
+    {
+      "hash": "0394522e88ca5db3aa50da327c7d3c11e30cc3b7",
+      "heading": "Tg values for common engineering plastics",
+      "level": "h2",
+      "text": "Tg values for common engineering plastics Choosing the right polymer requires balancing mechanical requirements with thermal limits. The table below provides a reference for the glass transition temperature of common engineering plastics. Use these values to determine the stable operating range for your components and to avoid issues like creep or sudden loss of stiffness."
+    },
+    {
+      "hash": "02842b08377539be654ab1179cf41e1d947c4424",
+      "heading": "Frequently asked questions",
+      "level": "h2",
+      "text": "Frequently asked questions Frequently asked questions"
+    },
+    {
+      "hash": "213ccc7ec05afc183fa9ec4f4516e39458e2d354",
+      "heading": "What is the glass transition temperature (Tg) of a polymer?",
+      "level": "h3",
+      "text": "What is the glass transition temperature (Tg) of a polymer? The glass transition temperature (Tg) is the temperature range over which the amorphous regions of a polymer transition from a rigid, glassy state to a more flexible, rubbery state. This transition affects the material's stiffness, dimensional stability and mechanical performance."
+    },
+    {
+      "hash": "55a0172f861db5ad27a6025306e806b641c4f78e",
+      "heading": "What happens when a polymer exceeds its glass transition temperature?",
+      "level": "h3",
+      "text": "What happens when a polymer exceeds its glass transition temperature? Above Tg, polymer chains gain mobility, causing a reduction in stiffness and an increase in thermal expansion. Under mechanical loads, the material may become more susceptible to creep and deformation."
+    },
+    {
+      "hash": "9515cdeb8dbd1a90b163918b200c9848f740da5d",
+      "heading": "What is the difference between glass transition temperature (Tg) and melting temperature (Tm)?",
+      "level": "h3",
+      "text": "What is the difference between glass transition temperature (Tg) and melting temperature (Tm)? Glass transition temperature describes the softening of amorphous regions within a polymer, while melting temperature marks the transition of crystalline regions into a molten state. A polymer does not necessarily melt when it exceeds its Tg."
+    },
+    {
+      "hash": "98c4a17683f757ce9cc60a0ad0201831faf41ba4",
+      "heading": "Can a plastic component be used above its glass transition temperature?",
+      "level": "h3",
+      "text": "Can a plastic component be used above its glass transition temperature? Yes, but its suitability depends on the polymer structure, mechanical loads, operating conditions and dimensional requirements. For load-bearing applications, engineers should evaluate the material's mechanical properties at the expected operating temperature rather than relying solely on Tg."
+    },
+    {
+      "hash": "ca4cbd7fe573ec54f4467e8a6abeae930f9492ef",
+      "heading": "How does glass transition temperature affect 3D printing?",
+      "level": "h3",
+      "text": "How does glass transition temperature affect 3D printing? Tg influences the thermal stability and dimensional accuracy of 3D-printed parts. For example, PLA can begin to soften at around 60°C, while ABS generally retains its stiffness better at the same temperature, making it more suitable for applications exposed to elevated temperatures."
+    },
+    {
+      "hash": "5a45f74428d1ece6697d508f0c404e741ecaa567",
+      "heading": "What factors affect the glass transition temperature of polymers?",
+      "level": "h3",
+      "text": "What factors affect the glass transition temperature of polymers? The glass transition temperature is influenced by chemical structure, molecular weight, chain flexibility, plasticizers and moisture absorption. For example, absorbed moisture can lower the Tg of nylon and reduce its stiffness."
+    },
+    {
+      "hash": "c51811c766ad4b05b1e02a31913d3308e3eeb035",
+      "heading": "How is glass transition temperature measured?",
+      "level": "h3",
+      "text": "How is glass transition temperature measured? The two common methods are differential scanning calorimetry (DSC), which measures changes in heat flow, and dynamic mechanical analysis (DMA), which measures changes in mechanical properties as temperature increases."
+    },
+    {
+      "hash": "b8e1701f4beb5cda6376682e733add41cf36e33a",
+      "heading": "Is glass transition temperature the same as maximum operating temperature?",
+      "level": "h3",
+      "text": "Is glass transition temperature the same as maximum operating temperature? No. Tg is an important indicator of thermal performance, but the maximum operating temperature also depends on mechanical loads, creep resistance, exposure duration and the specific material grade."
+    }
+  ],
+  "sitemap_lastmod": "2026-12-17T14:55:44+00:00",
+  "status": 200,
+  "structure_hash": "99f26a9ce25aa919994f118535e4aa9b58c9be61",
+  "text_excerpt": "Selecting a material without considering its glass transition temperature can lead to mechanical failure, particularly in load-bearing applications exposed to fluctuating temperatures. As a polymer approaches and exceeds Tg, its molecular chains gain mobility. This results in a sharp reduction in stiffness and a noticeable increase in the coefficient of thermal expansion (CTE), which can significantly affect dimensional stability and performance. What is the glass transition temperature? At a molecular level, the glass transition temperature marks the threshold where polymer chains gain mobility. Below the glass transition temperature, molecular chains are 'locked' in a rigid, disordered state with insufficient thermal energy for movement, resulting in a stiff and brittle material. Once the material exceeds the glass transition temperature, the chains absorb enough energy to overcome intermolecular forces and begin sliding past one another. This molecular shift causes the polymer to lose its structural stiffness and transition into a flexible, 'rubbery' state. For engineers, this change is vital as the material can no longer support the same mechanical loads once the chains are fr...",
+  "text_hash": "2e4ce0fbd2d3f591d64dea85565bdc5649223c55",
+  "title": "Glass transition temperature: A guide to polymer stability | Protolabs Network",
+  "url": "https://www.hubs.com/knowledge-base/glass-transition-temperature"
+}
