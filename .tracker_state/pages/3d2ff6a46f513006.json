@@ -1,0 +1,111 @@
+{
+  "canonical": "",
+  "category": "content",
+  "competitor": "PCBWay",
+  "ctas": [
+    {
+      "href": "https://www.pcbway.com/orderonline.aspx",
+      "text": "PCB Instant Quote"
+    },
+    {
+      "href": "javascript:void(0)",
+      "text": "Sign Up"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "By Source Files"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "View all source files projects"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "Source Files"
+    },
+    {
+      "href": "https://www.pcbway.com/blog/club-publish.html",
+      "text": "Submit for Publication"
+    },
+    {
+      "href": "https://www.pcbway.com/blog/Activities/Submit_for_Publication___Now_I_Write_Articles_in_PCBWay.html",
+      "text": "Write for PCBWay"
+    },
+    {
+      "href": "https://www.pcbway.com/blog?tag=PCB+industry",
+      "text": "PCB industry"
+    },
+    {
+      "href": "https://www.pcbway.com/contact.html",
+      "text": "Contact us"
+    }
+  ],
+  "discovered_via": "links",
+  "fetched_at": "2026-12-21T07:19:05+00:00",
+  "final_url": "https://www.pcbway.com/blog/PCB_Assembly/Why_Human_CAM_Review_Caught_Our_ESP32_S3_Trace_Short_in_29_Minutes_A_5_50_500_U_b22c0405.html",
+  "first_seen_at": "2026-12-21T07:19:05+00:00",
+  "h1": "Why Human CAM Review Caught Our ESP32-S3 Trace Short in 29 Minutes: A 5/50/500-Unit PCBWay Turnkey PCBA Case Study",
+  "headings": [
+    {
+      "level": "h1",
+      "text": "Why Human CAM Review Caught Our ESP32-S3 Trace Short in 29 Minutes: A 5/50/500-Unit PCBWay Turnkey PCBA Case Study"
+    },
+    {
+      "level": "h3",
+      "text": "Related articles"
+    }
+  ],
+  "images": [
+    {
+      "alt": "",
+      "src": "/project/img/images/avatar/user-pic.png"
+    },
+    {
+      "alt": "",
+      "src": "/project/img/images/loading-pro.gif"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3.us-west-2.amazonaws.com/web/23/10/03/1152415436848m.jpeg"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3.us-west-2.amazonaws.com/web/25/02/01/195239553dd028d967de6453aa74b91ac0e5423e73248m.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3-us-west-2.amazonaws.com/web/21/08/30/1823256917346m.png"
+    },
+    {
+      "alt": "",
+      "src": "/img/images/note-tips.png"
+    }
+  ],
+  "meta_description": "",
+  "modified_at": "",
+  "monitored_text": "PCBWay Community Search title or content Search PCBWay PCB Instant Quote CNC | 3D Printing Login Sign Up More Notifications No notifications. My Profile My projects My Likes My Deals My Goods for Bazaar Settings Sign Out Projects Categories DIY Electronics Arduino Hardware Audio Computers & USB Breakout Board Projects Home Automation LED Displays & Matrices IoT Robotics View all categories By Source Files Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Tad Boy Color SummerCart64 - a fully open source N64 flashcart Arduino RC engine sound & light controller with inertia simulation for ESP32 kv4p HT v1.7b QuinLED-Dig-Uno Bike Fingerprint - PCB Solar Powered WiFi Weather Station V2.0 RIP-Felix PS3 Tantalizer Frog Boy Color View all source files projects Featured Projects Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Featured Source Files Video View all projects Questions Sponsorships PCBWay Future Innovators Program Feedback Blog Store PCB Design Contest - 9th Project Design Contest - 2026 KiCad PCB Design Contest - 8th Project Design Contest - 7th Project Design Contest - KiCad Design Contest - 6th Project Design Contest - 5th PCB Design Contest - 4th PCB Design Contest - Raspberry Pi Pico Contest - PCB Design Tutorial - 3rd PCB Design Contest - I CAN SOLDER Kit Contest - 2nd PCB Design Contest - 1st PCB Design Contest Add questions Create a project Please verify your email address so that you can enjoy our more comprehensive services. Verify Now Blog > Why Human CAM Review Caught Our ESP32-S3 Trace Short in 29 Minutes: A 5/50/500-Unit PCBWay Turnkey PCBA Case Study Why Human CAM Review Caught Our ESP32-S3 Trace Short in 29 Minutes: A 5/50/500-Unit PCBWay Turnkey PCBA Case Study by: Engineer Dec 20,2026 <dynamic-value> <dynamic-value> Posted in PCB Assembly PCB Assembly SMT ESP32-S3 KiCad CAM Review Summary： An independent, zero-affiliate engineering audit documenting our real Nov-Dec 2026 run of an open-source 60x45mm ESP32-S3 + ICS-43434 MEMS mic board (SZHW-REF-VOICE-S3) through PCBWay's 24h bare-board and written 5/50/500-unit Turnkey PCBA workflow, including a 29-minute human CAM short catch and 11/11 BOM breakdown. Disclosure: This is an independent, 100% zero-affiliate, zero-sponsorship engineering case study (no coupons, kickbacks, or paid links requested). Most early hardware teams price out their first custom ESP32-S3 board strictly by looking at instant bare-PCB estimators. What gets overlooked until production day is how human CAM/DFM review and full 11/11 BOM procurement behave once you add fine-pitch RF modules and bottom-port MEMS microphones. Between November 24 and December 1, 2026, we ran our open-source 60 × 45 mm reference design (SZHW-REF-VOICE-S3, 11 BOM lines, 35 single-side SMD placements featuring an ESP32-S3-WROOM-1-N8R8, an ICS-43434 bottom-port I2S MEMS microphone, USB-C, and standard passives) through PCBWay's online bare-PCB calculator and written Turnkey PCBA quotation flow (#W1196990D4S4D1 / T-4D2W1196990D4 / W1196990D4S4D3). 1. 24-Hour Bare-Board Turnaround on 2-Layer Prototypes On standard 60 × 45 mm 2-layer HASL boards, PCBWay quoted $5.00 (5 pcs) and $42.84 (50 pcs) with a 24-hour fabrication turnaround. That turnaround is critical when a solo hardware engineer is iterating rapidly on bring-up boards before committing to a full pilot batch. 2. Human CAM Review in Action (2h 45m First EQ, 29-Min Short Catch) When we submitted our initial Rev 1.0 Gerber files: Within 2 hours 45 minutes, the assigned CAM engineer sent a targeted engineering query (EQ) confirming whether the unmasked bottom layer should receive full green solder mask (tented vias). Just 29 minutes after our reply, the CAM engineer caught a synthetic top-layer copper trace short across pads and attached an annotated red-box CAM screenshot so we could fix our DRC routing, regenerate Rev 1.1 Gerbers, and pass approval cleanly before any copper was etched. Inside the formal written BOM spreadsheet (T-4D2W1196990D4), the assembly engineer also proactively flagged the ICS-43434 bottom-port MEMS microphone's sensitivity to solder paste and board washing — an assembly detail automated instant-quote estimators rarely warn new founders about. 3. Written 5 / 50 / 500-Unit Turnkey PCBA Economics (All 11/11 Parts Confirmed) Unlike partial instant quotes that leave out-of-stock passives unpopulated, PCBWay's written quotation sourced all 11 of 11 BOM lines across every volume tier (2-layer HASL EXW): 5 pcs: $140.10 EXW ($28.02/pc — Bare PCB $55.43 + Assembly/Setup $29.00 + BOM $55.67, 21–23 days) 50 pcs: $699.89 EXW ($14.00/pc — Bare PCB $55.43 + Assembly $202.86 + BOM $441.60, 23–25 days; 4L ENIG PCB option $133.38) 500 pcs: $4,767.29 EXW ($9.53/pc — Bare PCB $232.85 + Assembly $456.44 + BOM $4,078.00, 26–28 days; 4L ENIG PCB option $518.81) By 500 units, component BOM represents 85.5% of total EXW cost (led by ESP32-S3-WROOM-1-N8R8 at $4.15 and ICS-43434 at $3.50), while assembly amortizes down to just $0.91/board. Open KiCad Pre-Flight Checklists & Landed-Cost Estimator We open-sourced our MIT-licensed KiCad Gerber/BOM/CPL pre-flight checklists on GitHub: https://github.com/poirot1226/shenzhen-ai-hardware-checklists Full 5-3,000 unit Shenzhen PCBA breakdown and free static landed-cost calculator on ShenzhenAIHardware: - China PCB Assembly Guide: https://shenzhenaihardware.com/china-pcb-assembly - Free Hardware Landed Cost Calculator: https://shenzhenaihardware.com/landed-cost-calculator Enter the year of your birth and check your Chinese Zodiac. Join us Wanna be a dedicated PCBWay writer? We definately look forward to having you with us. Submit for Publication Become Our Writer Leave a Comment ( 0 ) Share to: Previous：PCB Layout Guidelines for EMC Compliance: Part 6 – PCB Routing Layer Selection Next：No next one Related articles Why Human CAM Review Caught Our ESP32-S3 Trace Short in 29 Minutes: A 5/50/500-Unit PCBWay Turnkey PCBA Case Study Stop Plugging 0.64mm Square Headers Into Machined Round-Pin Sockets (Plus 2.54mm Drill Hole Notes How to Verify ESD Grounding at a PCB Assembly Workbench A practical guide to measuring ESD mats, wrist straps and garments in PCB assembly, with real meter readings and the ANSI/ESD S20.20 limits<dynamic-value> ( 0 ) Log in to post comments. Upload photo You can only upload 5 files in total. Each file cannot exceed 2MB. Supports JPG, JPEG, GIF, PNG, BMP 0 / 10000 It looks like you have not written anything. Please add a comment and try again. You can upload up to 5 images! Image size should not exceed 2MB! File format not supported! Post Comment View More Write for PCBWay Categories Select a Category Engineering Technical News PCB Layout Software Activities Help Center PCB Basic Information PCB Manufacturing Information PCB Design & Layout Flexible PCB Rigid-Flex PCB HDI PCB PCB Assembly Technology 3D Printing CNC Machining Sheet Metal Bending Countersink & Counterbore Hardware insertion Tapping Welding Sheet Cutting Injection Molding PCB Design Tutorial PCBWay Store HOT TAG PCB Printed Circuit Board PCB design PCB Board PCB layout Circuit Board Printed Circuit Boards PCB Design Tutorial PCB industry pcb manufacturing KiCad pcbway IF YOU MISSED IT 1 Why Human CAM Review Caught Our ESP32-S3 Trace Short in 29 Minutes: A 5/50/500-Unit PCBWay Turnkey PCBA Case Study 2 Why Standard PBT IDC Box Headers Melt in Lead-Free Reflow (Real PCB Failure + PA6T vs PA9T Bench Data) 3 How to Get $29 PCB Assembly and Meet the Requirements 4 PCBA Testing & Validation: Ensuring Quality and Reliability Before Production 5 Having PCBWay assemble a PC Board 6 Adding flexibility to PC board design by adding jumper wires 7 Building and troubleshooting a new PC board design. 8 Why do 0-ohm Resistors exist？ 9 Identification of Color-coded Resistor The PCB Way that recognize the talent and effort of the best ELECTRONIC designers in the World. © COPYRIGHT 2019 About us Contact us Follow us on Share to Facebook Share to Twitter Share to Reddit Share to Linkedin Back to top",
+  "published_at": "2026-12-20T00:00:00+00:00",
+  "requested_url": "https://www.pcbway.com/blog/PCB_Assembly/Why_Human_CAM_Review_Caught_Our_ESP32_S3_Trace_Short_in_29_Minutes_A_5_50_500_U_b22c0405.html",
+  "schema_version": 2,
+  "sections": [
+    {
+      "hash": "0cac36c7f57a47246e76aea00ff1d93a376071b5",
+      "heading": "Why Human CAM Review Caught Our ESP32-S3 Trace Short in 29 Minutes: A 5/50/500-Unit PCBWay Turnkey PCBA Case Study",
+      "level": "h1",
+      "text": "Why Human CAM Review Caught Our ESP32-S3 Trace Short in 29 Minutes: A 5/50/500-Unit PCBWay Turnkey PCBA Case Study by: Engineer Dec 20,2026 <dynamic-value> <dynamic-value> Posted in PCB Assembly PCB Assembly SMT ESP32-S3 KiCad CAM Review Summary： An independent, zero-affiliate engineering audit documenting our real Nov-Dec 2026 run of an open-source 60x45mm ESP32-S3 + ICS-43434 MEMS mic board (SZHW-REF-VOICE-S3) through PCBWay's 24h bare-board and written 5/50/500-unit Turnkey PCBA workflow, including a 29-minute human CAM short catch and 11/11 BOM breakdown. Disclosure: This is an independent, 100% zero-affiliate, zero-sponsorship engineering case study (no coupons, kickbacks, or paid links requested). Most early hardware teams price out their first custom ESP32-S3 board strictly by looking at instant bare-PCB estimators. What gets overlooked until production day is how human CAM/DFM review and full 11/11 BOM procurement behave once you add fine-pitch RF modules and bottom-port MEMS microphones. Between November 24 and December 1, 2026, we ran our open-source 60 × 45 mm reference design (SZHW-REF-VOICE-S3, 11 BOM lines, 35 single-side SMD placements featuring an ESP32-S3-WROOM-1-..."
+    },
+    {
+      "hash": "1c1185c5f52202feb2d725e764af32f838ac5592",
+      "heading": "Related articles",
+      "level": "h3",
+      "text": "Related articles Why Human CAM Review Caught Our ESP32-S3 Trace Short in 29 Minutes: A 5/50/500-Unit PCBWay Turnkey PCBA Case Study Stop Plugging 0.64mm Square Headers Into Machined Round-Pin Sockets (Plus 2.54mm Drill Hole Notes How to Verify ESD Grounding at a PCB Assembly Workbench A practical guide to measuring ESD mats, wrist straps and garments in PCB assembly, with real meter readings and the ANSI/ESD S20.20 limits."
+    }
+  ],
+  "sitemap_lastmod": "",
+  "status": 200,
+  "structure_hash": "bc6d4ec9d4615f5f913374bce6161a6ce75f6630",
+  "text_excerpt": "PCBWay Community Search title or content Search PCBWay PCB Instant Quote CNC | 3D Printing Login Sign Up More Notifications No notifications. My Profile My projects My Likes My Deals My Goods for Bazaar Settings Sign Out Projects Categories DIY Electronics Arduino Hardware Audio Computers & USB Breakout Board Projects Home Automation LED Displays & Matrices IoT Robotics View all categories By Source Files Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Tad Boy Color SummerCart64 - a fully open source N64 flashcart Arduino RC engine sound & light controller with inertia simulation for ESP32 kv4p HT v1.7b QuinLED-Dig-Uno Bike Fingerprint - PCB Solar Powered WiFi Weather Station V2.0 RIP-Felix PS3 Tantalizer Frog Boy Color View all source files projects Featured Projects Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Featured Source Files Video View all projects Questions Sponsorships PCBWay Future Innovators Program Feedback Blog Store PCB Design Contest - 9th Project Design Contest - 2026 KiCad PCB Design...",
+  "text_hash": "8c54f60b5e93e7ee74127ddcb32178fd718b11a9",
+  "title": "Why Human CAM Review Caught Our ESP32-S3 Trace Short in 29 Minutes: A 5/50/500-Unit PCBWay Turnkey PCBA Case Study - PCB Assembly - PCBway",
+  "url": "https://www.pcbway.com/blog/PCB_Assembly/Why_Human_CAM_Review_Caught_Our_ESP32_S3_Trace_Short_in_29_Minutes_A_5_50_500_U_b22c0405.html"
+}
