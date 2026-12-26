@@ -168,15 +168,13 @@
       "https://www.fictiv.com/articles/custom-end-effectors-and-eoat",
       "https://www.fictiv.com/articles/scientific-injection-molding",
       "https://www.fictiv.com/articles/anisotropic-vs-isotropic-materials",
-      "https://www.fictiv.com/articles/fictiv-named-one-of-fast-companys-2026-best-workplaces-for-innovators",
-      "https://www.fictiv.com/articles/food-grade-3dp-manufacturing",
-      "https://www.fictiv.com/articles/prototyping-with-casting",
-      "https://www.fictiv.com/articles/material-traceability-in-manufacturing",
-      "https://www.fictiv.com/articles/certificate-of-conformance",
-      "https://www.fictiv.com/articles/injection-molding-cycle-time",
-      "https://www.fictiv.com/articles/mro-inventory-management-jit-strategy",
-      "https://www.fictiv.com/articles/advanced-materials-guide-for-injection-molding",
-      "https://www.fictiv.com/articles/misumi-americas-unveils-ai-powered-supply-chain-platform"
+      "https://www.fictiv.com/articles/surgical-robotics-hardware-manufacturing",
+      "https://www.fictiv.com/articles/injection-molding-tolerances-an-in-depth-look",
+      "https://www.fictiv.com/articles/low-volume-manufacturing",
+      "https://www.fictiv.com/articles/pilot-production-manufacturing",
+      "https://www.fictiv.com/articles/large-plastic-part-injection-molding",
+      "https://www.fictiv.com/articles/fictivmade-part-8-final-part-unboxing-testing",
+      "https://www.fictiv.com/articles/design-for-testability-dft"
     ],
     "Hubs": [
       "https://www.hubs.com/cnc-machining",
@@ -783,15 +781,8 @@
       "https://quote.emachineshop.com/emachineshop/widget/upload"
     ]
   },
-  "last_run_at": "2026-12-25T07:53:50+00:00",
+  "last_run_at": "2026-12-26T07:27:33+00:00",
   "runs": [
-    {
-      "errors": 118,
-      "events": 90,
-      "finished_at": "2026-10-26T06:21:46+00:00",
-      "mode": "daily",
-      "run_id": "20261026T060612Z"
-    },
     {
       "errors": 101,
       "events": 208,
@@ -1204,6 +1195,13 @@
       "finished_at": "2026-12-25T07:53:50+00:00",
       "mode": "daily",
       "run_id": "20261225T073839Z"
+    },
+    {
+      "errors": 190,
+      "events": 71,
+      "finished_at": "2026-12-26T07:27:33+00:00",
+      "mode": "daily",
+      "run_id": "20261226T071257Z"
     }
   ],
   "schema_version": 2
