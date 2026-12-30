@@ -1,0 +1,155 @@
+{
+  "canonical": "",
+  "category": "content",
+  "competitor": "PCBWay",
+  "ctas": [
+    {
+      "href": "https://www.pcbway.com/orderonline.aspx",
+      "text": "PCB Instant Quote"
+    },
+    {
+      "href": "javascript:void(0)",
+      "text": "Sign Up"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "By Source Files"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "View all source files projects"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "Source Files"
+    },
+    {
+      "href": "https://www.pcbway.com/blog/club-publish.html",
+      "text": "Submit for Publication"
+    },
+    {
+      "href": "https://www.pcbway.com/blog/Activities/Submit_for_Publication___Now_I_Write_Articles_in_PCBWay.html",
+      "text": "Write for PCBWay"
+    },
+    {
+      "href": "https://www.pcbway.com/blog?tag=PCB+industry",
+      "text": "PCB industry"
+    },
+    {
+      "href": "https://www.pcbway.com/blog/PCB_Design_Tutorial/Rev_A_Bring_Up_Notes_Worth_Writing_Before_You_Hit_Place_Order_d700236a.html",
+      "text": "Rev-A Bring-Up Notes Worth Writing Before You Hit “Place Order”"
+    },
+    {
+      "href": "https://www.pcbway.com/contact.html",
+      "text": "Contact us"
+    }
+  ],
+  "discovered_via": "links",
+  "fetched_at": "2026-12-30T08:03:08+00:00",
+  "final_url": "https://www.pcbway.com/blog/PCB_Design_Tutorial/One_KiCad_BOM_two_pin_maps_Would_you_release_revision_B_556b3761.html",
+  "first_seen_at": "2026-12-30T08:03:08+00:00",
+  "h1": "One KiCad BOM, two pin maps. Would you release revision B?",
+  "headings": [
+    {
+      "level": "h1",
+      "text": "One KiCad BOM, two pin maps. Would you release revision B?"
+    },
+    {
+      "level": "h2",
+      "text": "Build a three-column table from the netlists"
+    },
+    {
+      "level": "h2",
+      "text": "Match the package to the order code"
+    },
+    {
+      "level": "h2",
+      "text": "What if the pins match?"
+    },
+    {
+      "level": "h2",
+      "text": "A question the designer can answer"
+    },
+    {
+      "level": "h3",
+      "text": "Related articles"
+    }
+  ],
+  "images": [
+    {
+      "alt": "",
+      "src": "/project/img/images/avatar/user-pic.png"
+    },
+    {
+      "alt": "",
+      "src": "/project/img/images/loading-pro.gif"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3.us-west-2.amazonaws.com/web/23/10/03/1152415436848m.jpeg"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3.us-west-2.amazonaws.com/web/25/02/01/195239553dd028d967de6453aa74b91ac0e5423e73248m.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3-us-west-2.amazonaws.com/web/21/08/30/1823256917346m.png"
+    },
+    {
+      "alt": "",
+      "src": "/img/images/note-tips.png"
+    }
+  ],
+  "meta_description": "",
+  "modified_at": "",
+  "monitored_text": "PCBWay Community Search title or content Search PCBWay PCB Instant Quote CNC | 3D Printing Login Sign Up More Notifications No notifications. My Profile My projects My Likes My Deals My Goods for Bazaar Settings Sign Out Projects Categories DIY Electronics Arduino Hardware Audio Computers & USB Breakout Board Projects Home Automation LED Displays & Matrices IoT Robotics View all categories By Source Files Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Tad Boy Color SummerCart64 - a fully open source N64 flashcart Arduino RC engine sound & light controller with inertia simulation for ESP32 kv4p HT v1.7b QuinLED-Dig-Uno Bike Fingerprint - PCB Solar Powered WiFi Weather Station V2.0 RIP-Felix PS3 Tantalizer Frog Boy Color View all source files projects Featured Projects Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Featured Source Files Video View all projects Questions Sponsorships PCBWay Future Innovators Program Feedback Blog Store PCB Design Contest - 9th Project Design Contest - 2026 KiCad PCB Design Contest - 8th Project Design Contest - 7th Project Design Contest - KiCad Design Contest - 6th Project Design Contest - 5th PCB Design Contest - 4th PCB Design Contest - Raspberry Pi Pico Contest - PCB Design Tutorial - 3rd PCB Design Contest - I CAN SOLDER Kit Contest - 2nd PCB Design Contest - 1st PCB Design Contest Add questions Create a project Please verify your email address so that you can enjoy our more comprehensive services. Verify Now Blog > One KiCad BOM, two pin maps. Would you release revision B? One KiCad BOM, two pin maps. Would you release revision B? by: Mark Dec 28,2026 <dynamic-value> <dynamic-value> Posted in PCB Design Tutorial KiCAD BOM Netlist LDO Summary： A regulator in two KiCad revisions has the same part number and footprint. Build a three-row table from the netlists, check the package drawing and decide which files to request before ordering the boards. A buyer sees the same line for U1 on two revisions of a 3.3 V supply. Both specify one TPS7A0533PDBZR regulator in a DBZ package. A library update changed the schematic symbol. Which revision should go to the board house? This is a synthetic review exercise. Nothing needs to be built. Both examples omit the supply, capacitors and load. One symbol is deliberately wrong. Build a three-column table from the netlists Use the two source sheets linked below. Export the schematic netlist in KiCad XML format for each revision. Search for each node with ref=\"U1\". Read its pin number and the name of the enclosing net. Ignore a leading slash in these top-level net names. Copy just the pin numbers and net names. Leave the pinfunction field out until you have checked the package drawing. Pin Rev A Rev B 1 GND GND 2 V3V3_SENSOR VBAT_RAW 3 VBAT_RAW V3V3_SENSOR Choose a revision before reading on. What evidence would you ask for from the designer? Match the package to the order code Open TI’s TPS7A05 data sheet and use the DBZ pin table. Pin 1 is ground. Pin 2 is the regulator output. Pin 3 is the input. If you followed only the label IN in the revised symbol, you could miss a connection from VBAT_RAW to pad 2. I would hold revision B. Before releasing anything, ask for a new schematic export and the PCB pad-to-net report for U1 from the same revision. Check the physical pad numbers against the package drawing, trace VBAT_RAW to the input and V3V3_SENSOR to the output, and verify pin 1 orientation. A schematic edit alone cannot show where the copper goes. What if the pins match? Even on revision A, suppose the input sits at 5.4 V and peaks at 5.6 V when the cable is plugged in. The recommended operating maximum is 5.5 V. There was 100 mV left in steady state and the peak went 100 mV beyond the recommended ceiling. The 6 V absolute maximum is a stress limit. It does not establish correct operation at 5.6 V. Verify the measurement at the input pin and resolve the excursion before releasing the design. A question the designer can answer “For U1 (TPS7A0533PDBZR) on revision B, the schematic export puts VBAT_RAW on pin 2. Can you send the pad-to-net report for U1 from the PCB you intend to build and confirm which revision pairs with the assembly BOM?” If the PCB report matches B, the board and schematic agree with each other but conflict with the package pinout. If it matches A, the files disagree. Both outcomes justify a hold for different reasons. TI TPS7A05 data sheet (DBZ pin table and sections 6.1 and 6.3) I work on BoardMargin. We prepared this exercise with AI assistance, checked the pin mapping against the manufacturer table and exported both revisions using KiCad CLI 9.0.9. The voltages are illustrative. Download both KiCad sheets and see the XML and CSV export commands Enter the year of your birth and check your Chinese Zodiac. Join us Wanna be a dedicated PCBWay writer? We definately look forward to having you with us. Submit for Publication Become Our Writer Leave a Comment ( 0 ) Share to: Previous：2.54mm Berg Strip & Pin Header Cross-Reference: Avoiding Reflow Blistering and Tail-Length Mismatch on PCBA Lines Next：Orange Pi Zero 3 1GB: A Tiny Board with Big Possibilities Related articles One KiCad BOM, two pin maps. Would you release revision B? Why Human CAM Review Caught Our ESP32-S3 Trace Short in 29 Minutes: A 5/50/500-Unit PCBWay Turnkey PCBA Case Study Problem in KiCad footprints that behave as locked when they are not. Advanced 8-CH RC Transmitter and Receiver using stm32f103 and Nrf24l01 Comments ( 0 ) Log in to post comments. Upload photo You can only upload 5 files in total. Each file cannot exceed 2MB. Supports JPG, JPEG, GIF, PNG, BMP 0 / 10000 It looks like you have not written anything. Please add a comment and try again. You can upload up to 5 images! Image size should not exceed 2MB! File format not supported! Post Comment View More Write for PCBWay Categories Select a Category Engineering Technical News PCB Layout Software Activities Help Center PCB Basic Information PCB Manufacturing Information PCB Design & Layout Flexible PCB Rigid-Flex PCB HDI PCB PCB Assembly Technology 3D Printing CNC Machining Sheet Metal Bending Countersink & Counterbore Hardware insertion Tapping Welding Sheet Cutting Injection Molding PCB Design Tutorial PCBWay Store Table of Contents HOT TAG PCB Printed Circuit Board PCB design PCB Board PCB layout Circuit Board Printed Circuit Boards PCB Design Tutorial PCB industry pcb manufacturing KiCad pcbway IF YOU MISSED IT 1 One KiCad BOM, two pin maps. Would you release revision B? 2 Rev-A Bring-Up Notes Worth Writing Before You Hit “Place Order” 3 Introduction to Current Divider 4 How to generate Gerber files from CircuitMaker 2.2.1.6? 5 How to Export Gerber Files in DesignSpark PCB V11.0.0? 6 How to add a Board Outline to Gerber Plots in DesignSpark PCB V11.0.0? 7 How to Generate Centroid File from DesignSpark PCB V11.0.0? 8 How to Generate Gerber Files in Fusion 360? 9 How to Generate a Pick and Place File in .csv Format from Fusion 360? The PCB Way that recognize the talent and effort of the best ELECTRONIC designers in the World. © COPYRIGHT 2019 About us Contact us Follow us on Share to Facebook Share to Twitter Share to Reddit Share to Linkedin Back to top",
+  "published_at": "2026-12-28T00:00:00+00:00",
+  "requested_url": "https://www.pcbway.com/blog/PCB_Design_Tutorial/One_KiCad_BOM_two_pin_maps_Would_you_release_revision_B_556b3761.html",
+  "schema_version": 2,
+  "sections": [
+    {
+      "hash": "87323b0f730d7a196d7a17a6e90cb06d9822fba0",
+      "heading": "One KiCad BOM, two pin maps. Would you release revision B?",
+      "level": "h1",
+      "text": "One KiCad BOM, two pin maps. Would you release revision B? by: Mark Dec 28,2026 <dynamic-value> <dynamic-value> Posted in PCB Design Tutorial KiCAD BOM Netlist LDO Summary： A regulator in two KiCad revisions has the same part number and footprint. Build a three-row table from the netlists, check the package drawing and decide which files to request before ordering the boards. A buyer sees the same line for U1 on two revisions of a 3.3 V supply. Both specify one TPS7A0533PDBZR regulator in a DBZ package. A library update changed the schematic symbol. Which revision should go to the board house? This is a synthetic review exercise. Nothing needs to be built. Both examples omit the supply, capacitors and load. One symbol is deliberately wrong. Build a three-column table from the netlists Use the two source sheets linked below. Export the schematic netlist in KiCad XML format for each revision. Search for each node with ref=\"U1\". Read its pin number and the name of the enclosing net. Ignore a leading slash in these top-level net names. Copy just the pin numbers and net names. Leave the pinfunction field out until you have checked the package drawing. Pin Rev A Rev B 1 GND GND 2 V3V3_S..."
+    },
+    {
+      "hash": "eb5e651e5dc737d2c32dd073b5fd7590e20fcca5",
+      "heading": "Build a three-column table from the netlists",
+      "level": "h2",
+      "text": "Build a three-column table from the netlists Use the two source sheets linked below. Export the schematic netlist in KiCad XML format for each revision. Search for each node with ref=\"U1\". Read its pin number and the name of the enclosing net. Ignore a leading slash in these top-level net names. Copy just the pin numbers and net names. Leave the pinfunction field out until you have checked the package drawing. Pin Rev A Rev B 1 GND GND 2 V3V3_SENSOR VBAT_RAW 3 VBAT_RAW V3V3_SENSOR Choose a revision before reading on. What evidence would you ask for from the designer?"
+    },
+    {
+      "hash": "7fc30b8c925bf4810d091bbdc70df81ae89e3488",
+      "heading": "Match the package to the order code",
+      "level": "h2",
+      "text": "Match the package to the order code Open TI’s TPS7A05 data sheet and use the DBZ pin table. Pin 1 is ground. Pin 2 is the regulator output. Pin 3 is the input. If you followed only the label IN in the revised symbol, you could miss a connection from VBAT_RAW to pad 2. I would hold revision B. Before releasing anything, ask for a new schematic export and the PCB pad-to-net report for U1 from the same revision. Check the physical pad numbers against the package drawing, trace VBAT_RAW to the input and V3V3_SENSOR to the output, and verify pin 1 orientation. A schematic edit alone cannot show where the copper goes."
+    },
+    {
+      "hash": "5c45b47c1cf2f0a50b3702a8f8511b8fe09824e7",
+      "heading": "What if the pins match?",
+      "level": "h2",
+      "text": "What if the pins match? Even on revision A, suppose the input sits at 5.4 V and peaks at 5.6 V when the cable is plugged in. The recommended operating maximum is 5.5 V. There was 100 mV left in steady state and the peak went 100 mV beyond the recommended ceiling. The 6 V absolute maximum is a stress limit. It does not establish correct operation at 5.6 V. Verify the measurement at the input pin and resolve the excursion before releasing the design."
+    },
+    {
+      "hash": "81b3a10791942a37c8ed442812f271b031d10c2e",
+      "heading": "A question the designer can answer",
+      "level": "h2",
+      "text": "A question the designer can answer “For U1 (TPS7A0533PDBZR) on revision B, the schematic export puts VBAT_RAW on pin 2. Can you send the pad-to-net report for U1 from the PCB you intend to build and confirm which revision pairs with the assembly BOM?” If the PCB report matches B, the board and schematic agree with each other but conflict with the package pinout. If it matches A, the files disagree. Both outcomes justify a hold for different reasons. TI TPS7A05 data sheet (DBZ pin table and sections 6.1 and 6.3) I work on BoardMargin. We prepared this exercise with AI assistance, checked the pin mapping against the manufacturer table and exported both revisions using KiCad CLI 9.0.9. The voltages are illustrative."
+    },
+    {
+      "hash": "e80b7463cc2d73f8e463e8206806b4344ba2d7f4",
+      "heading": "Related articles",
+      "level": "h3",
+      "text": "Related articles One KiCad BOM, two pin maps. Would you release revision B? Why Human CAM Review Caught Our ESP32-S3 Trace Short in 29 Minutes: A 5/50/500-Unit PCBWay Turnkey PCBA Case Study Problem in KiCad footprints that behave as locked when they are not. Advanced 8-CH RC Transmitter and Receiver using stm32f103 and Nrf24l01"
+    }
+  ],
+  "sitemap_lastmod": "",
+  "status": 200,
+  "structure_hash": "4b020b9c492c8b269324a7fc6aeed20bed91173d",
+  "text_excerpt": "PCBWay Community Search title or content Search PCBWay PCB Instant Quote CNC | 3D Printing Login Sign Up More Notifications No notifications. My Profile My projects My Likes My Deals My Goods for Bazaar Settings Sign Out Projects Categories DIY Electronics Arduino Hardware Audio Computers & USB Breakout Board Projects Home Automation LED Displays & Matrices IoT Robotics View all categories By Source Files Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Tad Boy Color SummerCart64 - a fully open source N64 flashcart Arduino RC engine sound & light controller with inertia simulation for ESP32 kv4p HT v1.7b QuinLED-Dig-Uno Bike Fingerprint - PCB Solar Powered WiFi Weather Station V2.0 RIP-Felix PS3 Tantalizer Frog Boy Color View all source files projects Featured Projects Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Featured Source Files Video View all projects Questions Sponsorships PCBWay Future Innovators Program Feedback Blog Store PCB Design Contest - 9th Project Design Contest - 2026 KiCad PCB Design...",
+  "text_hash": "cd99dc5200505788e20ac6c6e446e532ac451c5b",
+  "title": "One KiCad BOM, two pin maps. Would you release revision B? - PCB Design Tutorial - PCBway",
+  "url": "https://www.pcbway.com/blog/PCB_Design_Tutorial/One_KiCad_BOM_two_pin_maps_Would_you_release_revision_B_556b3761.html"
+}
