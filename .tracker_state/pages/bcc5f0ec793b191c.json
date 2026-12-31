@@ -1,0 +1,305 @@
+{
+  "canonical": "",
+  "category": "content",
+  "competitor": "PCBWay",
+  "ctas": [
+    {
+      "href": "https://www.pcbway.com/orderonline.aspx",
+      "text": "PCB Instant Quote"
+    },
+    {
+      "href": "javascript:void(0)",
+      "text": "Sign Up"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "By Source Files"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "View all source files projects"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "Source Files"
+    },
+    {
+      "href": "https://www.pcbway.com/pcbdesign/quotelayout",
+      "text": "PCB Layout"
+    },
+    {
+      "href": "https://www.pcbway.com/pcbdesign/quotelayout",
+      "text": "Get Free Layout Quote"
+    },
+    {
+      "href": "https://www.pcbway.com/blog/club-publish.html",
+      "text": "Submit for Publication"
+    },
+    {
+      "href": "https://www.pcbway.com/blog/Activities/Submit_for_Publication___Now_I_Write_Articles_in_PCBWay.html",
+      "text": "Write for PCBWay"
+    },
+    {
+      "href": "https://www.pcbway.com/blog?tag=PCB+industry",
+      "text": "PCB industry"
+    },
+    {
+      "href": "https://www.pcbway.com/contact.html",
+      "text": "Contact us"
+    }
+  ],
+  "discovered_via": "links",
+  "fetched_at": "2026-12-31T08:01:56+00:00",
+  "final_url": "https://www.pcbway.com/blog/PCB_Design_Layout/PCB_Layout_Guidelines_for_EMC_Compliance_Part_10_PCB_Ground_Plane_Splits_and_cc987bdc.html",
+  "first_seen_at": "2026-12-31T08:01:56+00:00",
+  "h1": "PCB Layout Guidelines for EMC Compliance: Part 10 – PCB Ground Plane Splits and Return Current Paths",
+  "headings": [
+    {
+      "level": "h1",
+      "text": "PCB Layout Guidelines for EMC Compliance: Part 10 – PCB Ground Plane Splits and Return Current Paths"
+    },
+    {
+      "level": "h2",
+      "text": "1. How Slots Are Formed"
+    },
+    {
+      "level": "h3",
+      "text": "1.1 Slots Caused by Power and Ground Plane Splitting"
+    },
+    {
+      "level": "h3",
+      "text": "1.2 Slots Caused by Dense Through-Holes"
+    },
+    {
+      "level": "h2",
+      "text": "2. How Slots Affect PCB EMC Compliance"
+    },
+    {
+      "level": "h3",
+      "text": "2.1 Current Distribution of High-Speed and Low-Speed Signals"
+    },
+    {
+      "level": "h3",
+      "text": "2.2 Understanding Ground Splitting"
+    },
+    {
+      "level": "h3",
+      "text": "2.3 Problems Caused by Signals Crossing Slots in Power or Ground Planes"
+    },
+    {
+      "level": "h2",
+      "text": "3. How to Handle Split Planes and Slots"
+    },
+    {
+      "level": "h3",
+      "text": "3.1 High-Speed Signals Requiring Strict Impedance Control Must Not Cross Split Planes"
+    },
+    {
+      "level": "h3",
+      "text": "3.2 Separate Grounds for Incompatible Circuits When Necessary"
+    },
+    {
+      "level": "h3",
+      "text": "3.3 Bridge the Gap When Crossing a Slot Is Unavoidable"
+    },
+    {
+      "level": "h3",
+      "text": "3.4 Avoid Placing External Connectors Across Ground Plane Gaps"
+    },
+    {
+      "level": "h3",
+      "text": "3.5 Handling High-Density Connectors"
+    },
+    {
+      "level": "h3",
+      "text": "3.6 Handling Signals Crossing a Separate Chassis or Quiet Ground Region"
+    },
+    {
+      "level": "h3",
+      "text": "Example: Reset Issues Caused by a Split Ground Plane"
+    },
+    {
+      "level": "h3",
+      "text": "Related articles"
+    }
+  ],
+  "images": [
+    {
+      "alt": "",
+      "src": "/project/img/images/avatar/user-pic.png"
+    },
+    {
+      "alt": "",
+      "src": "/project/img/images/loading-pro.gif"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3.us-west-2.amazonaws.com/web/23/10/03/1152415436848m.jpeg"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3.us-west-2.amazonaws.com/web/25/02/01/195239553dd028d967de6453aa74b91ac0e5423e73248m.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3-us-west-2.amazonaws.com/web/21/08/30/1823256917346m.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/31/11285617591760a1229d44724be3dff40e85e4eb25048t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/31/1130482714b4b3bbdfcf84f7e8d8095ba3381f1446660t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/31/113238461ac05cb8a8c4f47aab9652be6f856b1ca0575t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/31/1135119330f5067ed582741d4b22e30cae2e951894166t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/31/113742875ea90d90b3f824cc89c9d57d93a490a932241t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/31/135745060e5b992b3db694ab784fbc6ba24baee1f2452t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/31/1404310449fc46e2fc5c34e3fb9052d063686d1674268t.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/31/141334806af553379e11641b4b95248096a37790b3353t.jpeg"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/web/26/12/31/14081788695794c7cfd514ef8ae8f57bf5dda5baf8044t.png"
+    },
+    {
+      "alt": "",
+      "src": "/img/images/note-tips.png"
+    }
+  ],
+  "meta_description": "",
+  "modified_at": "",
+  "monitored_text": "PCBWay Community Search title or content Search PCBWay PCB Instant Quote CNC | 3D Printing Login Sign Up More Notifications No notifications. My Profile My projects My Likes My Deals My Goods for Bazaar Settings Sign Out Projects Categories DIY Electronics Arduino Hardware Audio Computers & USB Breakout Board Projects Home Automation LED Displays & Matrices IoT Robotics View all categories By Source Files Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Tad Boy Color SummerCart64 - a fully open source N64 flashcart Arduino RC engine sound & light controller with inertia simulation for ESP32 kv4p HT v1.7b QuinLED-Dig-Uno Bike Fingerprint - PCB Solar Powered WiFi Weather Station V2.0 RIP-Felix PS3 Tantalizer Frog Boy Color View all source files projects Featured Projects Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Featured Source Files Video View all projects Questions Sponsorships PCBWay Future Innovators Program Feedback Blog Store PCB Design Contest - 9th Project Design Contest - 2026 KiCad PCB Design Contest - 8th Project Design Contest - 7th Project Design Contest - KiCad Design Contest - 6th Project Design Contest - 5th PCB Design Contest - 4th PCB Design Contest - Raspberry Pi Pico Contest - PCB Design Tutorial - 3rd PCB Design Contest - I CAN SOLDER Kit Contest - 2nd PCB Design Contest - 1st PCB Design Contest Add questions Create a project Please verify your email address so that you can enjoy our more comprehensive services. Verify Now Blog > PCB Layout Guidelines for EMC Compliance: Part 10 – PCB Ground Plane Splits and Return Current Paths PCB Layout Guidelines for EMC Compliance: Part 10 – PCB Ground Plane Splits and Return Current Paths by: Mila Dec 31,2026 <dynamic-value> <dynamic-value> Posted in PCB Design & Layout PCB Layout EMC Compliance PCB Ground Plane split plane in pcb PCB Return Current Path In the previous article, we discussed the impact of vias on PCB EMC performance , including how via structures can affect signal integrity and electromagnetic interference. In this article, we will focus on another important aspect of PCB Layout : handling split planes and slots. Understanding how these structures affect the PCB Ground Plane and PCB Return Current Path is essential for maintaining good EMC performance. 1. How Slots Are Formed Slots are common structural features in PCB design. The split-plane issues often encountered during PCB Layout are, in fact, closely related to slots in the reference plane. They generally occur in two situations. 1.1 Slots Caused by Power and Ground Plane Splitting When a PCB contains multiple power supplies or ground networks, it is usually impractical to allocate a separate, complete plane to each network. A common approach is to divide one or more copper planes into different regions to accommodate these networks. These divisions create gaps between adjacent copper regions, forming slots in the power or ground plane. Such structures are commonly referred to as split planes in PCB design. 1.2 Slots Caused by Dense Through-Holes Through-holes include component pads and vias. When a through-hole passes through a ground or power plane without making an electrical connection to it, a clearance area, known as an antipad, must be provided around the hole to maintain electrical isolation. When through-holes are placed too close together, their antipads may overlap. This can narrow or interrupt the remaining copper between them, eventually forming a slot in the plane. (Figure 1. High-Density Through-Hole Layout) Figure 1 illustrates how densely spaced through-holes and overlapping antipads can create slots in a reference plane. This issue should be considered when designing high-density connectors. When connector pins pass through a power or ground plane, sufficient clearance must be maintained around each pin. If the antipads are too large relative to the pin spacing, the remaining copper may become narrow or disconnected, compromising the continuity of the PCB Ground Plane. 2. How Slots Affect PCB EMC Compliance Slots in power or ground planes can affect PCB EMC performance. Depending on their location, geometry, and relationship to signal routing, their effects may be either beneficial or detrimental. However, slots in the reference plane of a signal are generally undesirable because they can disrupt the PCB Return Current Path. 2.1 Current Distribution of High-Speed and Low-Speed Signals At relatively low frequencies, the resistive component has a greater influence on current distribution. Return current tends to spread over a relatively wide area of the ground plane, as shown in Figure 2. The current flows from point A to point B, while the return current travels through the ground plane back toward the source. (Figure 2: Return current of a low-speed signal) At higher frequencies, the inductive component becomes increasingly significant. The return current tends to follow the path of lowest impedance, concentrating near the signal trace to minimize the current loop area. (Figure 3. Return current of a high-speed signal) Figure 3 illustrates a typical high-frequency return current path. In this case, the current distribution is much narrower, with most of the return current concentrated directly beneath the signal trace on the reference plane. This difference is important when considering how a split plane in PCB design may affect signal routing. A slot beneath a signal trace can interrupt the return current path, particularly for high-speed signals. 2.2 Understanding Ground Splitting When a PCB contains circuits with different electrical characteristics, ground separation may sometimes be necessary. For example, circuits operating at different voltage levels, digital and analog circuits, high-speed and low-speed circuits, or circuits carrying large and small currents may require separate grounding regions to reduce unwanted coupling. The purpose of ground separation is to control the return current paths of different circuits and reduce the possibility of noise coupling through shared ground impedance. However, two points should be considered: First, ground separation is different from a signal trace crossing a slot in a power or ground plane. Ground separation involves arranging separate ground regions for different circuits, while crossing a slot refers to routing a signal over a gap in its reference plane. Second, separating ground regions does not necessarily mean isolating them completely. Where appropriate, the separate ground regions should be connected at carefully selected locations to maintain the required electrical relationship and provide a controlled return path. Ground splitting should not be applied indiscriminately. In many PCB designs, maintaining a continuous ground plane is preferable to dividing it into multiple regions. 2.3 Problems Caused by Signals Crossing Slots in Power or Ground Planes Neither high-speed nor low-speed signal traces should cross slots in their reference planes whenever this can be avoided. Routing a signal across a split plane can cause several problems: Increased current loop area: The return current must detour around the slot, increasing the loop area and inductance. This can lead to waveform distortion and ringing. Increased electromagnetic radiation: A larger current loop can produce stronger electromagnetic radiation and make the circuit more susceptible to external magnetic fields. Greater magnetic coupling: The enlarged loop increases the possibility of magnetic coupling with other circuits on the PCB, potentially causing crosstalk. Common-mode noise: The high-frequency voltage developed across the loop inductance can become a source of common-mode noise, which may be coupled onto external cables and generate additional radiation. Figure 4 illustrates how a slot in the ground plane can disrupt the return current path and contribute to crosstalk between high-frequency signals. (Figure 4. Grooves in the ground plane cause crosstalk between signals) For high-speed signals that require strict impedance control and are routed as stripline structures, slots in the upper or lower reference plane can also disrupt the intended transmission-line geometry. This creates impedance discontinuities and may cause signal reflections and other signal integrity problems. 3. How to Handle Split Planes and Slots The following guidelines can help reduce the impact of split planes and slots on PCB EMC performance. 3.1 High-Speed Signals Requiring Strict Impedance Control Must Not Cross Split Planes High-speed signals that require strict impedance control should not cross gaps in their reference planes. Such routing interrupts the PCB Return Current Path and changes the transmission-line geometry, resulting in impedance discontinuities and potentially serious signal integrity problems. Whenever possible, route these signals over a continuous reference plane. 3.2 Separate Grounds for Incompatible Circuits When Necessary When a PCB contains circuits that may interfere with one another through shared return paths, ground separation may be considered. However, the resulting ground arrangement should not force high-speed signals to cross split planes. Low-speed signals should also avoid crossing these gaps whenever possible. The goal is to reduce unwanted coupling while maintaining suitable reference planes and return current paths. 3.3 Bridge the Gap When Crossing a Slot Is Unavoidable If a signal trace cannot avoid crossing a slot, an appropriate bridging method should be considered to provide a return current path. One possible approach is to connect the relevant ground regions using ground vias near the signal transition. This allows the return current to transfer between reference planes more directly. Figure 5 illustrates a typical bridging arrangement. (Figure 5. When cross-section routing is unavoidable, effective bridging should be implemented) In some specific designs, a capacitor may be used to provide a high-frequency connection between reference regions. However, this approach must be evaluated according to the circuit topology, operating frequency, and voltage difference between the regions. A capacitor is not a universal solution, and different power or ground networks should not be connected without verifying that the connection is electrically appropriate. 3.4 Avoid Placing External Connectors Across Ground Plane Gaps External connectors should preferably be placed over a continuous ground plane rather than directly above a gap between ground regions. (Figure 6. Connectors must not be installed on floor-to-floor partitions) As illustrated in Figure 6, if points A and B on different ground regions have a significant potential difference, common-mode current may flow through the external cable, potentially causing common-mode radiation. The arrangement shown in Figure 6 is preferable because it helps reduce the potential difference between the connector's ground reference points and provides a more consistent return path. 3.5 Handling High-Density Connectors When high-density connectors pass through power or ground planes, the antipads around their pins may overlap if the pin spacing is too small relative to the clearance requirements. As shown in Figure 1, this can create slots and interrupt the continuity of the plane. During PCB Layout, connector pin assignments and plane clearances should be considered together. Where electrical isolation and safety requirements permit, ground connections can be arranged around connector pins or distributed appropriately among the pin rows to preserve as much ground-plane continuity as possible. The design should also account for pin spacing, antipad dimensions, electrical clearance requirements, and manufacturing constraints. Figure 7 shows an example of a connector layout designed to reduce interruptions in the ground plane. (Figure 7. Handling High-Density Connectors) 3.6 Handling Signals Crossing a Separate Chassis or Quiet Ground Region For I/O signals routed through cables to external subracks or cabinets, shielding and filtering may require a relatively clean reference, such as a chassis or protective ground. This reference should be designed to minimize interference from noise generated inside the PCB. In some designs, this chassis or quiet-ground region is kept separate from the board's internal logic ground. As a result, I/O signal traces may need to cross the boundary between these reference regions, as illustrated in Figure 8. (Figure 8. Schematic Diagram of a “Quiet Ground” Plane) Differential signals can tolerate certain common-mode disturbances because of their differential signaling and common-mode rejection characteristics. However, this does not mean that they can cross any reference-plane split without consideration. Differential-pair symmetry, coupling, and the common-mode return path must still be taken into account. For single-ended signals, a suitable return path must be provided. During PCB routing, the GND connection from the interface device should also be treated as part of the signal-return arrangement rather than being left without a defined path. Figure 9 shows a simple routing example for an RS-232 interface. (Figure 9: A schematic diagram of wiring that spans a “static ground” partition) Example: Reset Issues Caused by a Split Ground Plane In one practical design scenario, a reset signal was routed across the boundary between two separate ground regions. During ESD testing, the board experienced repeated resets when an ESD discharge was applied to the chassis. The reset trace was routed on the top signal layer, while the two ground regions were located on an inner layer and were not connected on the board. When an external disturbance occurred, a potential difference could develop between the two ground regions. Since the reset signal crossed this boundary, its return current path was disrupted, making the reset circuit more susceptible to interference. The routing and grounding arrangement was subsequently revised to avoid crossing the split ground region and to provide a more appropriate return path. After the modification, the board operated normally during the repeated ESD tests. This example demonstrates why split-plane boundaries should be considered during PCB Layout. Even a relatively simple signal, such as a reset line, can become vulnerable to external interference when its reference plane is discontinuous. Properly handling split planes and slots in PCB Layout is essential for maintaining continuous PCB return current paths and reducing unwanted electromagnetic interference. By keeping high-speed signal traces away from plane splits, maintaining continuous reference planes, and using appropriate bridging techniques when necessary, designers can improve signal integrity and EMC performance. In the next article, we will explore the relationship between signal quality and EMC, focusing on how signal integrity affects electromagnetic compatibility in PCB layout. Enter the year of your birth and check your Chinese Zodiac. Get Free Layout Quote Join us Wanna be a dedicated PCBWay writer? We definately look forward to having you with us. Submit for Publication Become Our Writer Leave a Comment ( 0 ) Share to: Previous：Why a 5 V Cable Can Read 4.713 V with Three Different Faults Next：No next one Related articles PCB Layout Guidelines for EMC Compliance: Part 10 – PCB Ground Plane Splits and Return Current Paths PCB Layout Guidelines for EMC Compliance: Part 9 – PCB Via Design and Signal Integrity PCB Layout Guidelines for EMC Compliance: Part 8 – Special Signal Handling PCB Layout Guidelines for EMC Compliance: Part 7 – PCB Impedance Control Comments ( 0 ) Log in to post comments. Upload photo You can only upload 5 files in total. Each file cannot exceed 2MB. Supports JPG, JPEG, GIF, PNG, BMP 0 / 10000 It looks like you have not written anything. Please add a comment and try again. You can upload up to 5 images! Image size should not exceed 2MB! File format not supported! Post Comment View More Write for PCBWay Categories Select a Category Engineering Technical News PCB Layout Software Activities Help Center PCB Basic Information PCB Manufacturing Information PCB Design & Layout Flexible PCB Rigid-Flex PCB HDI PCB PCB Assembly Technology 3D Printing CNC Machining Sheet Metal Bending Countersink & Counterbore Hardware insertion Tapping Welding Sheet Cutting Injection Molding PCB Design Tutorial PCBWay Store Table of Contents HOT TAG PCB Printed Circuit Board PCB design PCB Board PCB layout Circuit Board Printed Circuit Boards PCB Design Tutorial PCB industry pcb manufacturing KiCad pcbway IF YOU MISSED IT 1 PCB Layout Design Process from Schematic to Manufacturing 2 PCB Layout Guidelines for EMC Compliance: Part 10 – PCB Ground Plane Splits and Return Current Paths 3 PCB Layout Guidelines for EMC Compliance: Part 9 – PCB Via Design and Signal Integrity 4 PCB Layout Guidelines for EMC Compliance: Part 8 – Special Signal Handling 5 Why Do PCBs Usually Have an Even Number of Layers? 6 PCB Layout Guidelines for EMC Compliance: Part 7 – PCB Impedance Control 7 PCB Layout Guidelines for EMC Compliance: Part 6 – PCB Routing Layer Selection 8 PCB Layout Guidelines for EMC Compliance: Part 5 – Transmission Lines, Signal Reflection, and Crosstalk 9 PCB Layout Guidelines for EMC Compliance: Part 4 – PCB Grounding and Ground Plane Design The PCB Way that recognize the talent and effort of the best ELECTRONIC designers in the World. © COPYRIGHT 2019 About us Contact us Follow us on Share to Facebook Share to Twitter Share to Reddit Share to Linkedin Back to top",
+  "published_at": "2026-12-31T00:00:00+00:00",
+  "requested_url": "https://www.pcbway.com/blog/PCB_Design_Layout/PCB_Layout_Guidelines_for_EMC_Compliance_Part_10_PCB_Ground_Plane_Splits_and_cc987bdc.html",
+  "schema_version": 2,
+  "sections": [
+    {
+      "hash": "1881e07a737e2c1d7dc4f69dca580d92881e5f7b",
+      "heading": "PCB Layout Guidelines for EMC Compliance: Part 10 – PCB Ground Plane Splits and Return Current Paths",
+      "level": "h1",
+      "text": "PCB Layout Guidelines for EMC Compliance: Part 10 – PCB Ground Plane Splits and Return Current Paths by: Mila Dec 31,2026 <dynamic-value> <dynamic-value> Posted in PCB Design & Layout PCB Layout EMC Compliance PCB Ground Plane split plane in pcb PCB Return Current Path In the previous article, we discussed the impact of vias on PCB EMC performance , including how via structures can affect signal integrity and electromagnetic interference. In this article, we will focus on another important aspect of PCB Layout : handling split planes and slots. Understanding how these structures affect the PCB Ground Plane and PCB Return Current Path is essential for maintaining good EMC performance. 1. How Slots Are Formed Slots are common structural features in PCB design. The split-plane issues often encountered during PCB Layout are, in fact, closely related to slots in the reference plane. They generally occur in two situations. 1.1 Slots Caused by Power and Ground Plane Splitting When a PCB contains multiple power supplies or ground networks, it is usually impractical to allocate a separate, complete plane to each network. A common approach is to divide one or more copper planes into differe..."
+    },
+    {
+      "hash": "f20947d1cba026c51870daf12acb2295ef2da375",
+      "heading": "1. How Slots Are Formed",
+      "level": "h2",
+      "text": "1. How Slots Are Formed Slots are common structural features in PCB design. The split-plane issues often encountered during PCB Layout are, in fact, closely related to slots in the reference plane. They generally occur in two situations."
+    },
+    {
+      "hash": "c06216620f6753c28581d12f9b14b20a98b54825",
+      "heading": "1.1 Slots Caused by Power and Ground Plane Splitting",
+      "level": "h3",
+      "text": "1.1 Slots Caused by Power and Ground Plane Splitting When a PCB contains multiple power supplies or ground networks, it is usually impractical to allocate a separate, complete plane to each network. A common approach is to divide one or more copper planes into different regions to accommodate these networks. These divisions create gaps between adjacent copper regions, forming slots in the power or ground plane. Such structures are commonly referred to as split planes in PCB design."
+    },
+    {
+      "hash": "17fa6e4d4a69a558ab4be794b827fafa66e54595",
+      "heading": "1.2 Slots Caused by Dense Through-Holes",
+      "level": "h3",
+      "text": "1.2 Slots Caused by Dense Through-Holes Through-holes include component pads and vias. When a through-hole passes through a ground or power plane without making an electrical connection to it, a clearance area, known as an antipad, must be provided around the hole to maintain electrical isolation. When through-holes are placed too close together, their antipads may overlap. This can narrow or interrupt the remaining copper between them, eventually forming a slot in the plane. (Figure 1. High-Density Through-Hole Layout) Figure 1 illustrates how densely spaced through-holes and overlapping antipads can create slots in a reference plane. This issue should be considered when designing high-density connectors. When connector pins pass through a power or ground plane, sufficient clearance must be maintained around each pin. If the antipads are too large relative to the pin spacing, the remaining copper may become narrow or disconnected, compromising the continuity of the PCB Ground Plane."
+    },
+    {
+      "hash": "8b092d161f40aac84436e1ac517cb34e60c7fda3",
+      "heading": "2. How Slots Affect PCB EMC Compliance",
+      "level": "h2",
+      "text": "2. How Slots Affect PCB EMC Compliance Slots in power or ground planes can affect PCB EMC performance. Depending on their location, geometry, and relationship to signal routing, their effects may be either beneficial or detrimental. However, slots in the reference plane of a signal are generally undesirable because they can disrupt the PCB Return Current Path."
+    },
+    {
+      "hash": "5fbcb2030646e0637f27d92c607788a05e1ebdbc",
+      "heading": "2.1 Current Distribution of High-Speed and Low-Speed Signals",
+      "level": "h3",
+      "text": "2.1 Current Distribution of High-Speed and Low-Speed Signals At relatively low frequencies, the resistive component has a greater influence on current distribution. Return current tends to spread over a relatively wide area of the ground plane, as shown in Figure 2. The current flows from point A to point B, while the return current travels through the ground plane back toward the source. (Figure 2: Return current of a low-speed signal) At higher frequencies, the inductive component becomes increasingly significant. The return current tends to follow the path of lowest impedance, concentrating near the signal trace to minimize the current loop area. (Figure 3. Return current of a high-speed signal) Figure 3 illustrates a typical high-frequency return current path. In this case, the current distribution is much narrower, with most of the return current concentrated directly beneath the signal trace on the reference plane. This difference is important when considering how a split plane in PCB design may affect signal routing. A slot beneath a signal trace can interrupt the return current path, particularly for high-speed signals."
+    },
+    {
+      "hash": "c59c35df4fc3b317a5d471949f2bdf1976bd324d",
+      "heading": "2.2 Understanding Ground Splitting",
+      "level": "h3",
+      "text": "2.2 Understanding Ground Splitting When a PCB contains circuits with different electrical characteristics, ground separation may sometimes be necessary. For example, circuits operating at different voltage levels, digital and analog circuits, high-speed and low-speed circuits, or circuits carrying large and small currents may require separate grounding regions to reduce unwanted coupling. The purpose of ground separation is to control the return current paths of different circuits and reduce the possibility of noise coupling through shared ground impedance. However, two points should be considered: First, ground separation is different from a signal trace crossing a slot in a power or ground plane. Ground separation involves arranging separate ground regions for different circuits, while crossing a slot refers to routing a signal over a gap in its reference plane. Second, separating ground regions does not necessarily mean isolating them completely. Where appropriate, the separate ground regions should be connected at carefully selected locations to maintain the required electrical relationship and provide a controlled return path. Ground splitting should not be applied indiscrimi..."
+    },
+    {
+      "hash": "fc7c422a0804b0d460183533fb441fc9393ab395",
+      "heading": "2.3 Problems Caused by Signals Crossing Slots in Power or Ground Planes",
+      "level": "h3",
+      "text": "2.3 Problems Caused by Signals Crossing Slots in Power or Ground Planes Neither high-speed nor low-speed signal traces should cross slots in their reference planes whenever this can be avoided. Routing a signal across a split plane can cause several problems: Increased current loop area: The return current must detour around the slot, increasing the loop area and inductance. This can lead to waveform distortion and ringing. Increased electromagnetic radiation: A larger current loop can produce stronger electromagnetic radiation and make the circuit more susceptible to external magnetic fields. Greater magnetic coupling: The enlarged loop increases the possibility of magnetic coupling with other circuits on the PCB, potentially causing crosstalk. Common-mode noise: The high-frequency voltage developed across the loop inductance can become a source of common-mode noise, which may be coupled onto external cables and generate additional radiation. Figure 4 illustrates how a slot in the ground plane can disrupt the return current path and contribute to crosstalk between high-frequency signals. (Figure 4. Grooves in the ground plane cause crosstalk between signals) For high-speed signal..."
+    },
+    {
+      "hash": "8fce14af04e0b5f1cb1731358bfdd8f9849bc76d",
+      "heading": "3. How to Handle Split Planes and Slots",
+      "level": "h2",
+      "text": "3. How to Handle Split Planes and Slots The following guidelines can help reduce the impact of split planes and slots on PCB EMC performance."
+    },
+    {
+      "hash": "9a69258998781030ddb4e0827dfa4a9ecfe40a2a",
+      "heading": "3.1 High-Speed Signals Requiring Strict Impedance Control Must Not Cross Split Planes",
+      "level": "h3",
+      "text": "3.1 High-Speed Signals Requiring Strict Impedance Control Must Not Cross Split Planes High-speed signals that require strict impedance control should not cross gaps in their reference planes. Such routing interrupts the PCB Return Current Path and changes the transmission-line geometry, resulting in impedance discontinuities and potentially serious signal integrity problems. Whenever possible, route these signals over a continuous reference plane."
+    },
+    {
+      "hash": "96ba08938dec2e3359cb354445175a547c89499d",
+      "heading": "3.2 Separate Grounds for Incompatible Circuits When Necessary",
+      "level": "h3",
+      "text": "3.2 Separate Grounds for Incompatible Circuits When Necessary When a PCB contains circuits that may interfere with one another through shared return paths, ground separation may be considered. However, the resulting ground arrangement should not force high-speed signals to cross split planes. Low-speed signals should also avoid crossing these gaps whenever possible. The goal is to reduce unwanted coupling while maintaining suitable reference planes and return current paths."
+    },
+    {
+      "hash": "9d9a4a87e8fdf6bbe738c8ba4571819fc87b48f8",
+      "heading": "3.3 Bridge the Gap When Crossing a Slot Is Unavoidable",
+      "level": "h3",
+      "text": "3.3 Bridge the Gap When Crossing a Slot Is Unavoidable If a signal trace cannot avoid crossing a slot, an appropriate bridging method should be considered to provide a return current path. One possible approach is to connect the relevant ground regions using ground vias near the signal transition. This allows the return current to transfer between reference planes more directly. Figure 5 illustrates a typical bridging arrangement. (Figure 5. When cross-section routing is unavoidable, effective bridging should be implemented) In some specific designs, a capacitor may be used to provide a high-frequency connection between reference regions. However, this approach must be evaluated according to the circuit topology, operating frequency, and voltage difference between the regions. A capacitor is not a universal solution, and different power or ground networks should not be connected without verifying that the connection is electrically appropriate."
+    },
+    {
+      "hash": "4b203a394777f735aa7a3466efaf1046ddf717d6",
+      "heading": "3.4 Avoid Placing External Connectors Across Ground Plane Gaps",
+      "level": "h3",
+      "text": "3.4 Avoid Placing External Connectors Across Ground Plane Gaps External connectors should preferably be placed over a continuous ground plane rather than directly above a gap between ground regions. (Figure 6. Connectors must not be installed on floor-to-floor partitions) As illustrated in Figure 6, if points A and B on different ground regions have a significant potential difference, common-mode current may flow through the external cable, potentially causing common-mode radiation. The arrangement shown in Figure 6 is preferable because it helps reduce the potential difference between the connector's ground reference points and provides a more consistent return path."
+    },
+    {
+      "hash": "31ebf6b54c3feea67fe78f49014e84f52348a9eb",
+      "heading": "3.5 Handling High-Density Connectors",
+      "level": "h3",
+      "text": "3.5 Handling High-Density Connectors When high-density connectors pass through power or ground planes, the antipads around their pins may overlap if the pin spacing is too small relative to the clearance requirements. As shown in Figure 1, this can create slots and interrupt the continuity of the plane. During PCB Layout, connector pin assignments and plane clearances should be considered together. Where electrical isolation and safety requirements permit, ground connections can be arranged around connector pins or distributed appropriately among the pin rows to preserve as much ground-plane continuity as possible. The design should also account for pin spacing, antipad dimensions, electrical clearance requirements, and manufacturing constraints. Figure 7 shows an example of a connector layout designed to reduce interruptions in the ground plane. (Figure 7. Handling High-Density Connectors)"
+    },
+    {
+      "hash": "ce0b2fc621f37e7da0adecbb6ab1ddff96693711",
+      "heading": "3.6 Handling Signals Crossing a Separate Chassis or Quiet Ground Region",
+      "level": "h3",
+      "text": "3.6 Handling Signals Crossing a Separate Chassis or Quiet Ground Region For I/O signals routed through cables to external subracks or cabinets, shielding and filtering may require a relatively clean reference, such as a chassis or protective ground. This reference should be designed to minimize interference from noise generated inside the PCB. In some designs, this chassis or quiet-ground region is kept separate from the board's internal logic ground. As a result, I/O signal traces may need to cross the boundary between these reference regions, as illustrated in Figure 8. (Figure 8. Schematic Diagram of a “Quiet Ground” Plane) Differential signals can tolerate certain common-mode disturbances because of their differential signaling and common-mode rejection characteristics. However, this does not mean that they can cross any reference-plane split without consideration. Differential-pair symmetry, coupling, and the common-mode return path must still be taken into account. For single-ended signals, a suitable return path must be provided. During PCB routing, the GND connection from the interface device should also be treated as part of the signal-return arrangement rather than being..."
+    },
+    {
+      "hash": "eb38b2806b5be9883b7aff1c81586e5b94d92f0c",
+      "heading": "Example: Reset Issues Caused by a Split Ground Plane",
+      "level": "h3",
+      "text": "Example: Reset Issues Caused by a Split Ground Plane In one practical design scenario, a reset signal was routed across the boundary between two separate ground regions. During ESD testing, the board experienced repeated resets when an ESD discharge was applied to the chassis. The reset trace was routed on the top signal layer, while the two ground regions were located on an inner layer and were not connected on the board. When an external disturbance occurred, a potential difference could develop between the two ground regions. Since the reset signal crossed this boundary, its return current path was disrupted, making the reset circuit more susceptible to interference. The routing and grounding arrangement was subsequently revised to avoid crossing the split ground region and to provide a more appropriate return path. After the modification, the board operated normally during the repeated ESD tests. This example demonstrates why split-plane boundaries should be considered during PCB Layout. Even a relatively simple signal, such as a reset line, can become vulnerable to external interference when its reference plane is discontinuous. Properly handling split planes and slots in PCB..."
+    },
+    {
+      "hash": "2509f625d1d056494bb8005862bad9b94d6b84ca",
+      "heading": "Related articles",
+      "level": "h3",
+      "text": "Related articles PCB Layout Guidelines for EMC Compliance: Part 10 – PCB Ground Plane Splits and Return Current Paths PCB Layout Guidelines for EMC Compliance: Part 9 – PCB Via Design and Signal Integrity PCB Layout Guidelines for EMC Compliance: Part 8 – Special Signal Handling PCB Layout Guidelines for EMC Compliance: Part 7 – PCB Impedance Control"
+    }
+  ],
+  "sitemap_lastmod": "",
+  "status": 200,
+  "structure_hash": "20b1dd2510a929bf220482c532ab290dd0227a63",
+  "text_excerpt": "PCBWay Community Search title or content Search PCBWay PCB Instant Quote CNC | 3D Printing Login Sign Up More Notifications No notifications. My Profile My projects My Likes My Deals My Goods for Bazaar Settings Sign Out Projects Categories DIY Electronics Arduino Hardware Audio Computers & USB Breakout Board Projects Home Automation LED Displays & Matrices IoT Robotics View all categories By Source Files Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Tad Boy Color SummerCart64 - a fully open source N64 flashcart Arduino RC engine sound & light controller with inertia simulation for ESP32 kv4p HT v1.7b QuinLED-Dig-Uno Bike Fingerprint - PCB Solar Powered WiFi Weather Station V2.0 RIP-Felix PS3 Tantalizer Frog Boy Color View all source files projects Featured Projects Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Featured Source Files Video View all projects Questions Sponsorships PCBWay Future Innovators Program Feedback Blog Store PCB Design Contest - 9th Project Design Contest - 2026 KiCad PCB Design...",
+  "text_hash": "7209184988cbab841f5d49aa5be6526b9d1fd90c",
+  "title": "PCB Layout Guidelines for EMC Compliance: Part 10 – PCB Ground Plane Splits and Return Current Paths - PCB Design & Layout - PCBway",
+  "url": "https://www.pcbway.com/blog/PCB_Design_Layout/PCB_Layout_Guidelines_for_EMC_Compliance_Part_10_PCB_Ground_Plane_Splits_and_cc987bdc.html"
+}

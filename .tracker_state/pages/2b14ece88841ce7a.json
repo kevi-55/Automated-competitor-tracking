@@ -1,0 +1,157 @@
+{
+  "canonical": "",
+  "category": "content",
+  "competitor": "PCBWay",
+  "ctas": [
+    {
+      "href": "https://www.pcbway.com/orderonline.aspx",
+      "text": "PCB Instant Quote"
+    },
+    {
+      "href": "javascript:void(0)",
+      "text": "Sign Up"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "By Source Files"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "View all source files projects"
+    },
+    {
+      "href": "https://www.pcbway.com/project/shareproject?order=1",
+      "text": "Source Files"
+    },
+    {
+      "href": "https://www.pcbway.com/blog/club-publish.html",
+      "text": "Submit for Publication"
+    },
+    {
+      "href": "https://www.pcbway.com/blog/Activities/Submit_for_Publication___Now_I_Write_Articles_in_PCBWay.html",
+      "text": "Write for PCBWay"
+    },
+    {
+      "href": "https://www.pcbway.com/blog?tag=PCB+industry",
+      "text": "PCB industry"
+    },
+    {
+      "href": "https://www.pcbway.com/blog/Engineering_Technical/Stage_1_Frequency_Controlled_Atomic_State_Demonstrator_fdd319ac.html",
+      "text": "Stage 1: Frequency-Controlled Atomic-State Demonstrator"
+    },
+    {
+      "href": "https://www.pcbway.com/contact.html",
+      "text": "Contact us"
+    }
+  ],
+  "discovered_via": "links",
+  "fetched_at": "2026-12-31T08:01:56+00:00",
+  "final_url": "https://www.pcbway.com/blog/Engineering_Technical/Why_a_5_V_Cable_Can_Read_4_713_V_with_Three_Different_Faults_6129754c.html",
+  "first_seen_at": "2026-12-31T08:01:56+00:00",
+  "h1": "Why a 5 V Cable Can Read 4.713 V with Three Different Faults",
+  "headings": [
+    {
+      "level": "h1",
+      "text": "Why a 5 V Cable Can Read 4.713 V with Three Different Faults"
+    },
+    {
+      "level": "h2",
+      "text": "Move one resistor and watch the two terminals"
+    },
+    {
+      "level": "h2",
+      "text": "What the extra sense pair measures"
+    },
+    {
+      "level": "h2",
+      "text": "A fault a 4.75 V alarm would miss"
+    },
+    {
+      "level": "h3",
+      "text": "Related articles"
+    }
+  ],
+  "images": [
+    {
+      "alt": "",
+      "src": "/project/img/images/avatar/user-pic.png"
+    },
+    {
+      "alt": "",
+      "src": "/project/img/images/loading-pro.gif"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3.us-west-2.amazonaws.com/web/23/10/03/1152415436848m.jpeg"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3.us-west-2.amazonaws.com/web/25/02/01/195239553dd028d967de6453aa74b91ac0e5423e73248m.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcbwayfile.s3-us-west-2.amazonaws.com/web/21/08/30/1823256917346m.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/project/26/12/31/031910041c1d2dfb85dbe46848e733cb5ab0a6e872062.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/project/26/12/31/03192072629a06cf3980143ccb0deb2989975c3d34672.png"
+    },
+    {
+      "alt": "",
+      "src": "https://pcb-files.s3.us-west-2.amazonaws.com/project/26/12/31/031923577ffddfe039f6642a082d87b5064325dcd6364.png"
+    },
+    {
+      "alt": "",
+      "src": "/img/images/note-tips.png"
+    }
+  ],
+  "meta_description": "",
+  "modified_at": "",
+  "monitored_text": "PCBWay Community Search title or content Search PCBWay PCB Instant Quote CNC | 3D Printing Login Sign Up More Notifications No notifications. My Profile My projects My Likes My Deals My Goods for Bazaar Settings Sign Out Projects Categories DIY Electronics Arduino Hardware Audio Computers & USB Breakout Board Projects Home Automation LED Displays & Matrices IoT Robotics View all categories By Source Files Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Tad Boy Color SummerCart64 - a fully open source N64 flashcart Arduino RC engine sound & light controller with inertia simulation for ESP32 kv4p HT v1.7b QuinLED-Dig-Uno Bike Fingerprint - PCB Solar Powered WiFi Weather Station V2.0 RIP-Felix PS3 Tantalizer Frog Boy Color View all source files projects Featured Projects Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Featured Source Files Video View all projects Questions Sponsorships PCBWay Future Innovators Program Feedback Blog Store PCB Design Contest - 9th Project Design Contest - 2026 KiCad PCB Design Contest - 8th Project Design Contest - 7th Project Design Contest - KiCad Design Contest - 6th Project Design Contest - 5th PCB Design Contest - 4th PCB Design Contest - Raspberry Pi Pico Contest - PCB Design Tutorial - 3rd PCB Design Contest - I CAN SOLDER Kit Contest - 2nd PCB Design Contest - 1st PCB Design Contest Add questions Create a project Please verify your email address so that you can enjoy our more comprehensive services. Verify Now Blog > Why a 5 V Cable Can Read 4.713 V with Three Different Faults Why a 5 V Cable Can Read 4.713 V with Three Different Faults by: Engineer Dec 31,2026 <dynamic-value> <dynamic-value> Posted in Engineering Technical Electronic test Raspberry Pi Pico voltage drop ngspice cable tester Summary： Swap the resistance of the two leads in a cable and a meter across the load can show exactly the same reading. This LoopLens simulation shows which three voltages reveal where the loss occurs, and how a 60 ms return fault can escape a voltage alarm. A voltmeter across a 19.70 Ω load reads 4.713 V. The source is set to 5.00 V. Would you replace the cable or check the supply first? Here is a way to reproduce that reading three different ways in a simulator. It also shows why I gave my LoopLens board a separate pair of sense wires. Move one resistor and watch the two terminals Start with an ideal 5.00 V source. Put three resistors in series with the load to represent the supply’s internal resistance, the positive lead and the return lead. Set one to 1.00 Ω and the other two to 0.10 Ω each. In any order, the current is 5.00 V / (19.70 Ω + 1.20 Ω), or about 239.2 mA. Multiply by 19.70 Ω and you get 4.713 V across the load. The location of the largest resistance never enters that calculation. Now keep the black probe at the supply negative. Measure the supply output (S+), the far positive terminal (L+) and the far return terminal (L−), all against that same point. • Positive lead at 1.00 Ω. S+ reads 4.976 V, L+ reads 4.737 V and L− reads 0.024 V. The positive lead drops 239 mV. • Return lead at 1.00 Ω. L+ rises to 4.952 V and L− rises to 0.239 V. Both rose by 215 mV, so subtracting one from the other hides the change. • Supply resistance at 1.00 Ω. L+ and L− match the first case, but S+ falls to 4.761 V. The biggest drop now occurs before the cable. What the extra sense pair measures J1 senses the supply terminals. J2 connects to the far end of the cable. If the two negative terminals were shorted together on the tester, the jumper would bypass the very resistance we want to measure. The positive lead drops S+ − L+. The return drops L−. Comparing S+ before and during a load pulse gives the supply sag. Dividing each change in drop by the change in current gives an estimate of that segment’s resistance, including its contacts. In the Rev G design, a Pico H samples each voltage 64 times during a 200 ms pulse. An INA219 measures current through a 0.100 Ω shunt. A fault a 4.75 V alarm would miss For a second test, I set the simulated source to 5.10 V and raised the return resistance from 0.10 Ω to 1.00 Ω for 60 ms. The load voltage stayed above 4.75 V. The firmware replay gave 4.8078 V, about 58 mV above that threshold. The return estimate reached 0.99059 Ω and stayed above 0.53 Ω for 20 consecutive samples. That triggered RETURN_TRANSIENT. A voltage alarm alone would have missed the event. These are simulation results. My next step is to compare a Rev G prototype with independent bench readings. How would you measure the resistance added by the switch and test clips before checking the cable? LoopLens project, wiring and simulation results Watch the one-minute simulation on YouTube By Li Zhefu-CQU. AI tools assisted with design, firmware, simulation and writing. Enter the year of your birth and check your Chinese Zodiac. Join us Wanna be a dedicated PCBWay writer? We definately look forward to having you with us. Submit for Publication Become Our Writer Leave a Comment ( 0 ) Share to: Previous：Orange Pi Zero 3 1GB: A Tiny Board with Big Possibilities Next：PCB Layout Guidelines for EMC Compliance: Part 10 – PCB Ground Plane Splits and Return Current Paths Related articles Why a 5 V Cable Can Read 4.713 V with Three Different Faults Electric Safety PCB Necklace V1 Autodesk EAGLE + Fusion 360 : il CAD per la progettazione di Progetto1000 Comments ( 0 ) Log in to post comments. Upload photo You can only upload 5 files in total. Each file cannot exceed 2MB. Supports JPG, JPEG, GIF, PNG, BMP 0 / 10000 It looks like you have not written anything. Please add a comment and try again. You can upload up to 5 images! Image size should not exceed 2MB! File format not supported! Post Comment View More Write for PCBWay Categories Select a Category Engineering Technical News PCB Layout Software Activities Help Center PCB Basic Information PCB Manufacturing Information PCB Design & Layout Flexible PCB Rigid-Flex PCB HDI PCB PCB Assembly Technology 3D Printing CNC Machining Sheet Metal Bending Countersink & Counterbore Hardware insertion Tapping Welding Sheet Cutting Injection Molding PCB Design Tutorial PCBWay Store Table of Contents HOT TAG PCB Printed Circuit Board PCB design PCB Board PCB layout Circuit Board Printed Circuit Boards PCB Design Tutorial PCB industry pcb manufacturing KiCad pcbway IF YOU MISSED IT 1 How to generate Gerber files from Eagle 2 Why a 5 V Cable Can Read 4.713 V with Three Different Faults 3 How to Verify ESD Grounding at a PCB Assembly Workbench 4 A practical guide to measuring ESD mats, wrist straps and garments in PCB assembly, with real meter readings and the ANSI/ESD S20.20 limits. 5 Stage 1: Frequency-Controlled Atomic-State Demonstrator 6 Stage 2: Reaction Feasibility and Energy-Control Simulator 7 Stage 3: Licensed-Facility Reaction and Verification Platform 8 Combining Logic Gates and Diode Logic Gates 9 Magnos - A Journey Towards Voltage Amplification, Part 3 (220V Lightbulbs from USB) The PCB Way that recognize the talent and effort of the best ELECTRONIC designers in the World. © COPYRIGHT 2019 About us Contact us Follow us on Share to Facebook Share to Twitter Share to Reddit Share to Linkedin Back to top",
+  "published_at": "2026-12-31T00:00:00+00:00",
+  "requested_url": "https://www.pcbway.com/blog/Engineering_Technical/Why_a_5_V_Cable_Can_Read_4_713_V_with_Three_Different_Faults_6129754c.html",
+  "schema_version": 2,
+  "sections": [
+    {
+      "hash": "e08709b3d662ded15dea49b13d4ce7895268e220",
+      "heading": "Why a 5 V Cable Can Read 4.713 V with Three Different Faults",
+      "level": "h1",
+      "text": "Why a 5 V Cable Can Read 4.713 V with Three Different Faults by: Engineer Dec 31,2026 <dynamic-value> <dynamic-value> Posted in Engineering Technical Electronic test Raspberry Pi Pico voltage drop ngspice cable tester Summary： Swap the resistance of the two leads in a cable and a meter across the load can show exactly the same reading. This LoopLens simulation shows which three voltages reveal where the loss occurs, and how a 60 ms return fault can escape a voltage alarm. A voltmeter across a 19.70 Ω load reads 4.713 V. The source is set to 5.00 V. Would you replace the cable or check the supply first? Here is a way to reproduce that reading three different ways in a simulator. It also shows why I gave my LoopLens board a separate pair of sense wires. Move one resistor and watch the two terminals Start with an ideal 5.00 V source. Put three resistors in series with the load to represent the supply’s internal resistance, the positive lead and the return lead. Set one to 1.00 Ω and the other two to 0.10 Ω each. In any order, the current is 5.00 V / (19.70 Ω + 1.20 Ω), or about 239.2 mA. Multiply by 19.70 Ω and you get 4.713 V across the load. The location of the largest resistance n..."
+    },
+    {
+      "hash": "42d7aa922c846f9d6f42b3999b48bf5cf62ce69e",
+      "heading": "Move one resistor and watch the two terminals",
+      "level": "h2",
+      "text": "Move one resistor and watch the two terminals Start with an ideal 5.00 V source. Put three resistors in series with the load to represent the supply’s internal resistance, the positive lead and the return lead. Set one to 1.00 Ω and the other two to 0.10 Ω each. In any order, the current is 5.00 V / (19.70 Ω + 1.20 Ω), or about 239.2 mA. Multiply by 19.70 Ω and you get 4.713 V across the load. The location of the largest resistance never enters that calculation. Now keep the black probe at the supply negative. Measure the supply output (S+), the far positive terminal (L+) and the far return terminal (L−), all against that same point. • Positive lead at 1.00 Ω. S+ reads 4.976 V, L+ reads 4.737 V and L− reads 0.024 V. The positive lead drops 239 mV. • Return lead at 1.00 Ω. L+ rises to 4.952 V and L− rises to 0.239 V. Both rose by 215 mV, so subtracting one from the other hides the change. • Supply resistance at 1.00 Ω. L+ and L− match the first case, but S+ falls to 4.761 V. The biggest drop now occurs before the cable."
+    },
+    {
+      "hash": "bfb4e90cf7ffbe3d8e49f187f828dbf7119ece6f",
+      "heading": "What the extra sense pair measures",
+      "level": "h2",
+      "text": "What the extra sense pair measures J1 senses the supply terminals. J2 connects to the far end of the cable. If the two negative terminals were shorted together on the tester, the jumper would bypass the very resistance we want to measure. The positive lead drops S+ − L+. The return drops L−. Comparing S+ before and during a load pulse gives the supply sag. Dividing each change in drop by the change in current gives an estimate of that segment’s resistance, including its contacts. In the Rev G design, a Pico H samples each voltage 64 times during a 200 ms pulse. An INA219 measures current through a 0.100 Ω shunt."
+    },
+    {
+      "hash": "bb0f54202859e03edde43c43e0086a22cdbda219",
+      "heading": "A fault a 4.75 V alarm would miss",
+      "level": "h2",
+      "text": "A fault a 4.75 V alarm would miss For a second test, I set the simulated source to 5.10 V and raised the return resistance from 0.10 Ω to 1.00 Ω for 60 ms. The load voltage stayed above 4.75 V. The firmware replay gave 4.8078 V, about 58 mV above that threshold. The return estimate reached 0.99059 Ω and stayed above 0.53 Ω for 20 consecutive samples. That triggered RETURN_TRANSIENT. A voltage alarm alone would have missed the event. These are simulation results. My next step is to compare a Rev G prototype with independent bench readings. How would you measure the resistance added by the switch and test clips before checking the cable? LoopLens project, wiring and simulation results Watch the one-minute simulation on YouTube By Li Zhefu-CQU. AI tools assisted with design, firmware, simulation and writing."
+    },
+    {
+      "hash": "d5f402dfe46788578102a6e40817cf80599d9ec5",
+      "heading": "Related articles",
+      "level": "h3",
+      "text": "Related articles Why a 5 V Cable Can Read 4.713 V with Three Different Faults Electric Safety PCB Necklace V1 Autodesk EAGLE + Fusion 360 : il CAD per la progettazione di Progetto1000"
+    }
+  ],
+  "sitemap_lastmod": "",
+  "status": 200,
+  "structure_hash": "0d80f405d1f7cd0d36faee497e6fc2d72a2eb24b",
+  "text_excerpt": "PCBWay Community Search title or content Search PCBWay PCB Instant Quote CNC | 3D Printing Login Sign Up More Notifications No notifications. My Profile My projects My Likes My Deals My Goods for Bazaar Settings Sign Out Projects Categories DIY Electronics Arduino Hardware Audio Computers & USB Breakout Board Projects Home Automation LED Displays & Matrices IoT Robotics View all categories By Source Files Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Tad Boy Color SummerCart64 - a fully open source N64 flashcart Arduino RC engine sound & light controller with inertia simulation for ESP32 kv4p HT v1.7b QuinLED-Dig-Uno Bike Fingerprint - PCB Solar Powered WiFi Weather Station V2.0 RIP-Felix PS3 Tantalizer Frog Boy Color View all source files projects Featured Projects Onju Voice - AI assistant replacement to Google Nest Mini by @justLV LogicAnalyzer V6.0 DIY 1kW Open Source MPPT Solar Charge Controller Featured Source Files Video View all projects Questions Sponsorships PCBWay Future Innovators Program Feedback Blog Store PCB Design Contest - 9th Project Design Contest - 2026 KiCad PCB Design...",
+  "text_hash": "2e6b7ed5df507354066dfa8f690cfb9720187a26",
+  "title": "Why a 5 V Cable Can Read 4.713 V with Three Different Faults - Engineering Technical - PCBway",
+  "url": "https://www.pcbway.com/blog/Engineering_Technical/Why_a_5_V_Cable_Can_Read_4_713_V_with_Three_Different_Faults_6129754c.html"
+}
